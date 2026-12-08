@@ -14,17 +14,17 @@
     "thsottiaux": {
       "username": "thsottiaux",
       "userId": "1953337039510003712",
-      "sinceId": "2129481549313970616",
-      "lastCheckedAt": "2026-12-08T02:45:51.806Z",
-      "lastSuccessAt": "2026-12-08T02:45:51.806Z",
-      "lastRunStatus": "bootstrapped",
-      "postsScanned": 20,
+      "sinceId": "2130209164953841732",
+      "lastCheckedAt": "2026-12-08T13:42:11.031Z",
+      "lastSuccessAt": "2026-12-08T13:42:11.031Z",
+      "lastRunStatus": "checked-2-posts",
+      "postsScanned": 22,
       "latestObservedPost": {
-        "id": "2129481549313970616",
-        "canonicalId": "2129481549313970616",
-        "text": "@mark_k @OpenAI Hi",
-        "createdAt": "2026-12-06T07:42:19.000Z",
-        "url": "https://x.com/thsottiaux/status/2129481549313970616",
+        "id": "2130209164953841732",
+        "canonicalId": "2130209164953841732",
+        "text": "Someone said \"big\" on slack, and I agree",
+        "createdAt": "2026-12-08T07:53:36.000Z",
+        "url": "https://x.com/thsottiaux/status/2130209164953841732",
         "media": []
       }
     },
@@ -32,9 +32,9 @@
       "username": "sama",
       "userId": "1605",
       "sinceId": "2129644484980085159",
-      "lastCheckedAt": "2026-12-08T02:45:52.468Z",
-      "lastSuccessAt": "2026-12-08T02:45:52.468Z",
-      "lastRunStatus": "bootstrapped",
+      "lastCheckedAt": "2026-12-08T13:42:11.473Z",
+      "lastSuccessAt": "2026-12-08T13:42:11.473Z",
+      "lastRunStatus": "checked-0-posts",
       "postsScanned": 18,
       "latestObservedPost": {
         "id": "2129644484980085159",
@@ -49,9 +49,9 @@
       "username": "gdb",
       "userId": "162124540",
       "sinceId": "2129711927203098814",
-      "lastCheckedAt": "2026-12-08T02:45:53.188Z",
-      "lastSuccessAt": "2026-12-08T02:45:53.188Z",
-      "lastRunStatus": "bootstrapped",
+      "lastCheckedAt": "2026-12-08T13:42:11.966Z",
+      "lastSuccessAt": "2026-12-08T13:42:11.966Z",
+      "lastRunStatus": "checked-0-posts",
       "postsScanned": 20,
       "latestObservedPost": {
         "id": "2129711927203098814",
@@ -66,9 +66,9 @@
       "username": "OpenAI",
       "userId": "4398626122",
       "sinceId": "2129265016436334731",
-      "lastCheckedAt": "2026-12-08T02:45:54.189Z",
-      "lastSuccessAt": "2026-12-08T02:45:54.189Z",
-      "lastRunStatus": "bootstrapped",
+      "lastCheckedAt": "2026-12-08T13:42:12.414Z",
+      "lastSuccessAt": "2026-12-08T13:42:12.414Z",
+      "lastRunStatus": "checked-0-posts",
       "postsScanned": 17,
       "latestObservedPost": {
         "id": "2129265016436334731",
@@ -93,9 +93,9 @@
       "username": "dkundel",
       "userId": "53388766",
       "sinceId": "2129316931509662177",
-      "lastCheckedAt": "2026-12-08T02:45:55.851Z",
-      "lastSuccessAt": "2026-12-08T02:45:55.851Z",
-      "lastRunStatus": "bootstrapped",
+      "lastCheckedAt": "2026-12-08T13:42:14.481Z",
+      "lastSuccessAt": "2026-12-08T13:42:14.481Z",
+      "lastRunStatus": "checked-0-posts",
       "postsScanned": 10,
       "latestObservedPost": {
         "id": "2129316931509662177",
@@ -112,7 +112,6 @@
     {
       "version": "4371f541e68dd53ec046b50f2d177fcb55196ee8ffc1c08ce96f57048bcc79cf",
       "id": "2128395632465576043",
-      "canonicalId": "2128395632465576043",
       "text": "My dot just confirmed that the reset is done",
       "createdAt": "2026-12-03T07:47:17.000Z",
       "url": "https://x.com/thsottiaux/status/2128395632465576043",
@@ -137,7 +136,6 @@
     {
       "version": "805bd3a30b50edf9294842aa36d51d6ac09556b89e8e0e72a4a74046d70d79f0",
       "id": "2127987172976529572",
-      "canonicalId": "2127987172976529572",
       "text": "Took a while longer to propagate, but all done. Tomorrow, we reset again. Will just say that it will by by EOD and not a specific time to give a little more flexibility.",
       "createdAt": "2026-12-02T04:44:12.000Z",
       "url": "https://x.com/thsottiaux/status/2127987172976529572",
@@ -246,7 +244,9 @@
     "2128690053711093780": "df4ec4f74f6061d90c351c05fb21102afb2533d209eb7c01fb5bd541bc744130",
     "2128973874465571298": "0f88f66a9aad71ba6d55efefb23d76b780c0fca3324f68c95bf57ce51d167e82",
     "2129302796709364174": "6a3680ff239d7292dba3db404a09a8eb6ad19bc6ac38c060f84c3683ca366a7d",
-    "2129316931509662177": "871f0f8feb2095ae371103b84617362ff8b909fa1833fcaf65759624ea455280"
+    "2129316931509662177": "871f0f8feb2095ae371103b84617362ff8b909fa1833fcaf65759624ea455280",
+    "2130208982250008624": "7c98bff7b9baf7d51ab274569a93e04980f65ad5dab49be1e63d1526a0a36625",
+    "2130209164953841732": "d62b2475e14ecec291a2bb252e10c046cf4e6ea9c9d8f8f7560e7b3882b0a852"
   },
   "eventParserVersion": 5
 }
