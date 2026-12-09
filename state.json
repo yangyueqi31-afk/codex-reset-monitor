@@ -15,8 +15,8 @@
       "username": "thsottiaux",
       "userId": "1953337039510003712",
       "sinceId": "2130209164953841732",
-      "lastCheckedAt": "2026-12-09T00:20:45.016Z",
-      "lastSuccessAt": "2026-12-09T00:20:45.016Z",
+      "lastCheckedAt": "2026-12-09T11:43:24.765Z",
+      "lastSuccessAt": "2026-12-09T11:43:24.765Z",
       "lastRunStatus": "checked-0-posts",
       "postsScanned": 22,
       "latestObservedPost": {
@@ -32,9 +32,9 @@
       "username": "sama",
       "userId": "1605",
       "sinceId": "2130437180019638711",
-      "lastCheckedAt": "2026-12-09T00:20:45.709Z",
-      "lastSuccessAt": "2026-12-09T00:20:45.709Z",
-      "lastRunStatus": "checked-1-posts",
+      "lastCheckedAt": "2026-12-09T11:43:25.268Z",
+      "lastSuccessAt": "2026-12-09T11:43:25.268Z",
+      "lastRunStatus": "checked-0-posts",
       "postsScanned": 19,
       "latestObservedPost": {
         "id": "2130437180019638711",
@@ -48,17 +48,17 @@
     "gdb": {
       "username": "gdb",
       "userId": "162124540",
-      "sinceId": "2129711927203098814",
-      "lastCheckedAt": "2026-12-09T00:20:47.250Z",
-      "lastSuccessAt": "2026-12-09T00:20:47.250Z",
-      "lastRunStatus": "checked-0-posts",
-      "postsScanned": 20,
+      "sinceId": "2130571560499208300",
+      "lastCheckedAt": "2026-12-09T11:43:26.056Z",
+      "lastSuccessAt": "2026-12-09T11:43:26.056Z",
+      "lastRunStatus": "checked-1-posts",
+      "postsScanned": 21,
       "latestObservedPost": {
-        "id": "2129711927203098814",
-        "canonicalId": "2129711927203098814",
-        "text": "Astra for embeddings",
-        "createdAt": "2026-12-06T22:57:46.000Z",
-        "url": "https://x.com/gdb/status/2129711927203098814",
+        "id": "2130571560499208300",
+        "canonicalId": "2130571560499208300",
+        "text": "excited to work more closely with Millennium!",
+        "createdAt": "2026-12-09T07:53:38.000Z",
+        "url": "https://x.com/gdb/status/2130571560499208300",
         "media": []
       }
     },
@@ -66,9 +66,9 @@
       "username": "OpenAI",
       "userId": "4398626122",
       "sinceId": "2130429982266843333",
-      "lastCheckedAt": "2026-12-09T00:20:48.034Z",
-      "lastSuccessAt": "2026-12-09T00:20:48.034Z",
-      "lastRunStatus": "checked-1-posts",
+      "lastCheckedAt": "2026-12-09T11:43:26.523Z",
+      "lastSuccessAt": "2026-12-09T11:43:26.523Z",
+      "lastRunStatus": "checked-0-posts",
       "postsScanned": 18,
       "latestObservedPost": {
         "id": "2130429982266843333",
@@ -81,20 +81,27 @@
     },
     "openaidevs": {
       "username": "OpenAIDevs",
-      "userId": null,
-      "sinceId": null,
-      "lastCheckedAt": null,
-      "lastSuccessAt": null,
-      "lastRunStatus": "collection-failed",
-      "postsScanned": 0,
-      "latestObservedPost": null
+      "userId": "1633874951508721686",
+      "sinceId": "2130413973585449028",
+      "lastCheckedAt": "2026-12-09T11:43:27.368Z",
+      "lastSuccessAt": "2026-12-09T11:43:27.368Z",
+      "lastRunStatus": "bootstrapped",
+      "postsScanned": 7,
+      "latestObservedPost": {
+        "id": "2130413973585449028",
+        "canonicalId": "2130413973585449028",
+        "text": "@JuanjoSC @OpenAI @idir_ouhab we want to see the recording!",
+        "createdAt": "2026-12-08T21:27:27.000Z",
+        "url": "https://x.com/OpenAIDevs/status/2130413973585449028",
+        "media": []
+      }
     },
     "dkundel": {
       "username": "dkundel",
       "userId": "53388766",
       "sinceId": "2129316931509662177",
-      "lastCheckedAt": "2026-12-09T00:20:49.763Z",
-      "lastSuccessAt": "2026-12-09T00:20:49.763Z",
+      "lastCheckedAt": "2026-12-09T11:43:28.319Z",
+      "lastSuccessAt": "2026-12-09T11:43:28.319Z",
       "lastRunStatus": "checked-0-posts",
       "postsScanned": 10,
       "latestObservedPost": {
@@ -107,7 +114,7 @@
       }
     }
   },
-  "lastRunStatus": "degraded-5-of-6-accounts",
+  "lastRunStatus": "checked-6-accounts",
   "matches": [
     {
       "version": "4371f541e68dd53ec046b50f2d177fcb55196ee8ffc1c08ce96f57048bcc79cf",
@@ -248,7 +255,15 @@
     "2130208982250008624": "7c98bff7b9baf7d51ab274569a93e04980f65ad5dab49be1e63d1526a0a36625",
     "2130209164953841732": "d62b2475e14ecec291a2bb252e10c046cf4e6ea9c9d8f8f7560e7b3882b0a852",
     "2130437180019638711": "dd4fd83105a0014e305e024b001f8b1bce30ecd4e8a9b1c6859394c9b9b2f9b0",
-    "2130429982266843333": "592b32e8bdd81dc228e59b40fd2013188339af51e61585974bf8f741cd0f7d36"
+    "2130429982266843333": "592b32e8bdd81dc228e59b40fd2013188339af51e61585974bf8f741cd0f7d36",
+    "2130571560499208300": "a36ce6899b0f5b1b9be110710a95b18c8982ab50bf3a09e3e9eed52ade7ee1a6",
+    "2129283231568535730": "c893ed516cc0052e7e4398bedb637cbeb2c53ba004d876b3ec0d1c030b2efa6b",
+    "2130036423755780118": "a65b7c1975029e6ffbd425055d47775ab727a08d3b2efaa4c17678a1abb592fb",
+    "2130036435915096290": "8a8c7961688d7dff11c522ca0837faad9de1ed23ae614a21b96d212ddbfc3bae",
+    "2130036447692689726": "58d4a96edf9490155a695474abfd4953da2fd61c524577b2b086aadd144a5c4f",
+    "2130089994920579348": "0ebfddb9574209681af8063c2ca7beedb913ea227ad36615bcde60c6dbde1735",
+    "2130391140058689929": "e7cd3103fc949fed046d2484117297c9029870424c316b1d7cd476f6c1bb570e",
+    "2130413973585449028": "ead36fd10495092e8ffe29c0b96418e82f600201f90e9de21cb5deea9f552907"
   },
   "eventParserVersion": 5
 }
