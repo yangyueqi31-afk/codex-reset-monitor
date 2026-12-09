@@ -15,9 +15,9 @@
       "username": "thsottiaux",
       "userId": "1953337039510003712",
       "sinceId": "2130209164953841732",
-      "lastCheckedAt": "2026-12-08T13:42:11.031Z",
-      "lastSuccessAt": "2026-12-08T13:42:11.031Z",
-      "lastRunStatus": "checked-2-posts",
+      "lastCheckedAt": "2026-12-09T00:20:45.016Z",
+      "lastSuccessAt": "2026-12-09T00:20:45.016Z",
+      "lastRunStatus": "checked-0-posts",
       "postsScanned": 22,
       "latestObservedPost": {
         "id": "2130209164953841732",
@@ -31,17 +31,17 @@
     "sama": {
       "username": "sama",
       "userId": "1605",
-      "sinceId": "2129644484980085159",
-      "lastCheckedAt": "2026-12-08T13:42:11.473Z",
-      "lastSuccessAt": "2026-12-08T13:42:11.473Z",
-      "lastRunStatus": "checked-0-posts",
-      "postsScanned": 18,
+      "sinceId": "2130437180019638711",
+      "lastCheckedAt": "2026-12-09T00:20:45.709Z",
+      "lastSuccessAt": "2026-12-09T00:20:45.709Z",
+      "lastRunStatus": "checked-1-posts",
+      "postsScanned": 19,
       "latestObservedPost": {
-        "id": "2129644484980085159",
-        "canonicalId": "2129644484980085159",
-        "text": "If you get a plus subscription, and ask your dot to find ways to save you money (cancel unused subscriptions, find eligible refunds, negotiate lower rates, etc) I think you will have a good chance of saving more money than the cost of ChatGPT!",
-        "createdAt": "2026-12-06T18:29:46.000Z",
-        "url": "https://x.com/sama/status/2129644484980085159",
+        "id": "2130437180019638711",
+        "canonicalId": "2130437180019638711",
+        "text": "@RamaswmySridhar 🩵\n\nmy very first \"whoa this is crazy\" moment with chatgpt was when it found a song from my childhood i could only remember some approximate lyrics and the beat from",
+        "createdAt": "2026-12-08T22:59:39.000Z",
+        "url": "https://x.com/sama/status/2130437180019638711",
         "media": []
       }
     },
@@ -49,8 +49,8 @@
       "username": "gdb",
       "userId": "162124540",
       "sinceId": "2129711927203098814",
-      "lastCheckedAt": "2026-12-08T13:42:11.966Z",
-      "lastSuccessAt": "2026-12-08T13:42:11.966Z",
+      "lastCheckedAt": "2026-12-09T00:20:47.250Z",
+      "lastSuccessAt": "2026-12-09T00:20:47.250Z",
       "lastRunStatus": "checked-0-posts",
       "postsScanned": 20,
       "latestObservedPost": {
@@ -65,17 +65,17 @@
     "openai": {
       "username": "OpenAI",
       "userId": "4398626122",
-      "sinceId": "2129265016436334731",
-      "lastCheckedAt": "2026-12-08T13:42:12.414Z",
-      "lastSuccessAt": "2026-12-08T13:42:12.414Z",
-      "lastRunStatus": "checked-0-posts",
-      "postsScanned": 17,
+      "sinceId": "2130429982266843333",
+      "lastCheckedAt": "2026-12-09T00:20:48.034Z",
+      "lastSuccessAt": "2026-12-09T00:20:48.034Z",
+      "lastRunStatus": "checked-1-posts",
+      "postsScanned": 18,
       "latestObservedPost": {
-        "id": "2129265016436334731",
-        "canonicalId": "2129265016436334731",
-        "text": "Joint statement from OpenAI and Anthropic on recent advances in cryptography\n\nhttps://t.co/yq9pJFAEkc",
-        "createdAt": "2026-12-05T17:21:54.000Z",
-        "url": "https://x.com/OpenAI/status/2129265016436334731",
+        "id": "2130429982266843333",
+        "canonicalId": "2130429982266843333",
+        "text": "Microsoft just patched a serious vulnerability in .NET Framework on Windows that @SLCyberSec discovered using Codex and our Daybreak models, with OpenAI coordinating the response.\n\nSearchlight brought the finding to us to help determine how far it reached. One of the hardest parts of investigating a flaw in widely used software is figuring out what the same bug lets an attacker do in different products. Together, we used Codex to trace the flaw through Microsoft Exchange and SharePoint, verified its impact in our lab, and reported our findings to Microsoft.\n\nAs our models improve, one of the clearest measures of AI’s progress in cybersecurity will be how much we can shorten the time between finding a flaw and patching the last affected machine.\n\nhttps://t.co/nGJMMvlNWM",
+        "createdAt": "2026-12-08T22:31:03.000Z",
+        "url": "https://x.com/OpenAI/status/2130429982266843333",
         "media": []
       }
     },
@@ -93,8 +93,8 @@
       "username": "dkundel",
       "userId": "53388766",
       "sinceId": "2129316931509662177",
-      "lastCheckedAt": "2026-12-08T13:42:14.481Z",
-      "lastSuccessAt": "2026-12-08T13:42:14.481Z",
+      "lastCheckedAt": "2026-12-09T00:20:49.763Z",
+      "lastSuccessAt": "2026-12-09T00:20:49.763Z",
       "lastRunStatus": "checked-0-posts",
       "postsScanned": 10,
       "latestObservedPost": {
@@ -246,7 +246,9 @@
     "2129302796709364174": "6a3680ff239d7292dba3db404a09a8eb6ad19bc6ac38c060f84c3683ca366a7d",
     "2129316931509662177": "871f0f8feb2095ae371103b84617362ff8b909fa1833fcaf65759624ea455280",
     "2130208982250008624": "7c98bff7b9baf7d51ab274569a93e04980f65ad5dab49be1e63d1526a0a36625",
-    "2130209164953841732": "d62b2475e14ecec291a2bb252e10c046cf4e6ea9c9d8f8f7560e7b3882b0a852"
+    "2130209164953841732": "d62b2475e14ecec291a2bb252e10c046cf4e6ea9c9d8f8f7560e7b3882b0a852",
+    "2130437180019638711": "dd4fd83105a0014e305e024b001f8b1bce30ecd4e8a9b1c6859394c9b9b2f9b0",
+    "2130429982266843333": "592b32e8bdd81dc228e59b40fd2013188339af51e61585974bf8f741cd0f7d36"
   },
   "eventParserVersion": 5
 }
