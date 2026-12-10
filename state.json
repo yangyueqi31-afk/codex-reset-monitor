@@ -14,17 +14,17 @@
     "thsottiaux": {
       "username": "thsottiaux",
       "userId": "1953337039510003712",
-      "sinceId": "2130209164953841732",
-      "lastCheckedAt": "2026-12-10T01:46:19.164Z",
-      "lastSuccessAt": "2026-12-10T01:46:19.164Z",
-      "lastRunStatus": "checked-0-posts",
-      "postsScanned": 22,
+      "sinceId": "2130890565025968208",
+      "lastCheckedAt": "2026-12-10T16:00:14.690Z",
+      "lastSuccessAt": "2026-12-10T16:00:14.690Z",
+      "lastRunStatus": "checked-1-posts",
+      "postsScanned": 23,
       "latestObservedPost": {
-        "id": "2130209164953841732",
-        "canonicalId": "2130209164953841732",
-        "text": "Someone said \"big\" on slack, and I agree",
-        "createdAt": "2026-12-08T07:53:36.000Z",
-        "url": "https://x.com/thsottiaux/status/2130209164953841732",
+        "id": "2130890565025968208",
+        "canonicalId": "2130890565025968208",
+        "text": "@utsav_sha @OpenAI Welcome!!",
+        "createdAt": "2026-12-10T05:01:15.000Z",
+        "url": "https://x.com/thsottiaux/status/2130890565025968208",
         "media": []
       }
     },
@@ -32,8 +32,8 @@
       "username": "sama",
       "userId": "1605",
       "sinceId": "2130437180019638711",
-      "lastCheckedAt": "2026-12-10T01:46:19.554Z",
-      "lastSuccessAt": "2026-12-10T01:46:19.554Z",
+      "lastCheckedAt": "2026-12-10T16:00:15.269Z",
+      "lastSuccessAt": "2026-12-10T16:00:15.269Z",
       "lastRunStatus": "checked-0-posts",
       "postsScanned": 19,
       "latestObservedPost": {
@@ -49,9 +49,9 @@
       "username": "gdb",
       "userId": "162124540",
       "sinceId": "2130718761158357054",
-      "lastCheckedAt": "2026-12-10T01:46:20.565Z",
-      "lastSuccessAt": "2026-12-10T01:46:20.565Z",
-      "lastRunStatus": "checked-1-posts",
+      "lastCheckedAt": "2026-12-10T16:00:16.058Z",
+      "lastSuccessAt": "2026-12-10T16:00:16.058Z",
+      "lastRunStatus": "checked-0-posts",
       "postsScanned": 22,
       "latestObservedPost": {
         "id": "2130718761158357054",
@@ -66,9 +66,9 @@
       "username": "OpenAI",
       "userId": "4398626122",
       "sinceId": "2130769873542205743",
-      "lastCheckedAt": "2026-12-10T01:46:21.319Z",
-      "lastSuccessAt": "2026-12-10T01:46:21.319Z",
-      "lastRunStatus": "checked-4-posts",
+      "lastCheckedAt": "2026-12-10T16:00:16.531Z",
+      "lastSuccessAt": "2026-12-10T16:00:16.531Z",
+      "lastRunStatus": "checked-0-posts",
       "postsScanned": 22,
       "latestObservedPost": {
         "id": "2130769873542205743",
@@ -196,9 +196,9 @@
       "username": "OpenAIDevs",
       "userId": "1633874951508721686",
       "sinceId": "2130725151797108763",
-      "lastCheckedAt": "2026-12-10T01:46:22.287Z",
-      "lastSuccessAt": "2026-12-10T01:46:22.287Z",
-      "lastRunStatus": "checked-4-posts",
+      "lastCheckedAt": "2026-12-10T16:00:17.494Z",
+      "lastSuccessAt": "2026-12-10T16:00:17.494Z",
+      "lastRunStatus": "checked-0-posts",
       "postsScanned": 11,
       "latestObservedPost": {
         "id": "2130725151797108763",
@@ -213,8 +213,8 @@
       "username": "dkundel",
       "userId": "53388766",
       "sinceId": "2129316931509662177",
-      "lastCheckedAt": "2026-12-10T01:46:23.129Z",
-      "lastSuccessAt": "2026-12-10T01:46:23.129Z",
+      "lastCheckedAt": "2026-12-10T16:00:18.534Z",
+      "lastSuccessAt": "2026-12-10T16:00:18.534Z",
       "lastRunStatus": "checked-0-posts",
       "postsScanned": 10,
       "latestObservedPost": {
@@ -385,7 +385,8 @@
     "2130694538574573800": "b9acdc7bea149db28025dc68c81907dd0c924be06cba6b60777b399d875d9c9e",
     "2130696328225108137": "cf38d30e7ddfb17eea3de14440916c3e520469d5015423f3b7b52cc8c5ad2f48",
     "2130719641378984201": "1aa0702d7c2aae98568c6b955eb935914c5dea2104322c8b2bfb49b146136ece",
-    "2130725151797108763": "f5c5096d6615646cdb2a955217b9e51373b1d797d5a4140b6818bbf9a27b6b51"
+    "2130725151797108763": "f5c5096d6615646cdb2a955217b9e51373b1d797d5a4140b6818bbf9a27b6b51",
+    "2130890565025968208": "65411b9443626225e7b92b1a46d47958118a0e4d5e55a4fcb1f29711150279ab"
   },
   "eventParserVersion": 5
 }
