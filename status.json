@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-10T16:00:18.542Z",
+  "updatedAt": "2026-12-11T07:59:07.697Z",
   "username": "thsottiaux",
   "keyword": "reset",
   "monitor": {
     "provider": "fxembed",
-    "lastCheckedAt": "2026-12-10T16:00:18.534Z",
-    "lastSuccessAt": "2026-12-10T16:00:18.534Z",
+    "lastCheckedAt": "2026-12-11T07:59:07.695Z",
+    "lastSuccessAt": "2026-12-11T07:59:07.695Z",
     "lastRunStatus": "checked-6-accounts"
   },
   "latestObservedPost": {
-    "id": "2130890565025968208",
-    "text": "@utsav_sha @OpenAI Welcome!!",
-    "url": "https://x.com/thsottiaux/status/2130890565025968208",
-    "postCreatedAt": "2026-12-10T05:01:15.000Z"
+    "id": "2131180581295886349",
+    "text": "@pubm1x Hey I know the one on that site",
+    "url": "https://x.com/dkundel/status/2131180581295886349",
+    "postCreatedAt": "2026-12-11T00:13:40.000Z"
   },
   "latest": {
     "reset": {
