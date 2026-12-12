@@ -14,51 +14,51 @@
     "thsottiaux": {
       "username": "thsottiaux",
       "userId": "1953337039510003712",
-      "sinceId": "2131549443787001867",
-      "lastCheckedAt": "2026-12-12T01:16:40.890Z",
-      "lastSuccessAt": "2026-12-12T01:16:40.890Z",
-      "lastRunStatus": "checked-15-posts",
-      "postsScanned": 40,
+      "sinceId": "2131669589620891663",
+      "lastCheckedAt": "2026-12-12T15:39:01.583Z",
+      "lastSuccessAt": "2026-12-12T15:39:01.583Z",
+      "lastRunStatus": "checked-9-posts",
+      "postsScanned": 49,
       "latestObservedPost": {
-        "id": "2131549443787001867",
-        "canonicalId": "2131549443787001867",
-        "text": "@Elshayib Efficient, smart, usable. Pick three.",
-        "createdAt": "2026-12-12T00:39:24.000Z",
-        "url": "https://x.com/thsottiaux/status/2131549443787001867",
+        "id": "2131669589620891663",
+        "canonicalId": "2131669589620891663",
+        "text": "@synthwavedd Agree. But also GPT-6.3 Astra",
+        "createdAt": "2026-12-12T08:36:49.000Z",
+        "url": "https://x.com/thsottiaux/status/2131669589620891663",
         "media": []
       }
     },
     "sama": {
       "username": "sama",
       "userId": "1605",
-      "sinceId": "2131552311147208746",
-      "lastCheckedAt": "2026-12-12T01:16:40.956Z",
-      "lastSuccessAt": "2026-12-12T01:16:40.956Z",
-      "lastRunStatus": "checked-10-posts",
-      "postsScanned": 29,
+      "sinceId": "2131570395572842785",
+      "lastCheckedAt": "2026-12-12T15:39:02.484Z",
+      "lastSuccessAt": "2026-12-12T15:39:02.484Z",
+      "lastRunStatus": "checked-3-posts",
+      "postsScanned": 32,
       "latestObservedPost": {
-        "id": "2131552311147208746",
-        "canonicalId": "2131552311147208746",
-        "text": "@LuminaBench P1 is a great car!",
-        "createdAt": "2026-12-12T00:50:47.000Z",
-        "url": "https://x.com/sama/status/2131552311147208746",
+        "id": "2131570395572842785",
+        "canonicalId": "2131570395572842785",
+        "text": "check out its wave simulation lol\n\nhttps://t.co/B9xYkTdpug",
+        "createdAt": "2026-12-12T02:02:39.000Z",
+        "url": "https://x.com/sama/status/2131570395572842785",
         "media": []
       }
     },
     "gdb": {
       "username": "gdb",
       "userId": "162124540",
-      "sinceId": "2131545961357005059",
-      "lastCheckedAt": "2026-12-12T01:16:42.077Z",
-      "lastSuccessAt": "2026-12-12T01:16:42.077Z",
-      "lastRunStatus": "checked-4-posts",
-      "postsScanned": 29,
+      "sinceId": "2131577438459383833",
+      "lastCheckedAt": "2026-12-12T15:39:03.710Z",
+      "lastSuccessAt": "2026-12-12T15:39:03.710Z",
+      "lastRunStatus": "checked-1-posts",
+      "postsScanned": 30,
       "latestObservedPost": {
-        "id": "2131545961357005059",
-        "canonicalId": "2131545961357005059",
-        "text": "\"Nothing else comes close in competency of design, speed, or token efficiency.\" ❤️",
-        "createdAt": "2026-12-12T00:25:34.000Z",
-        "url": "https://x.com/gdb/status/2131545961357005059",
+        "id": "2131577438459383833",
+        "canonicalId": "2131577438459383833",
+        "text": "there are no coincidences",
+        "createdAt": "2026-12-12T02:30:38.000Z",
+        "url": "https://x.com/gdb/status/2131577438459383833",
         "media": []
       }
     },
@@ -66,9 +66,9 @@
       "username": "OpenAI",
       "userId": "4398626122",
       "sinceId": "2131479599213351401",
-      "lastCheckedAt": "2026-12-12T01:16:42.911Z",
-      "lastSuccessAt": "2026-12-12T01:16:42.911Z",
-      "lastRunStatus": "checked-3-posts",
+      "lastCheckedAt": "2026-12-12T15:39:04.457Z",
+      "lastSuccessAt": "2026-12-12T15:39:04.457Z",
+      "lastRunStatus": "checked-0-posts",
       "postsScanned": 27,
       "latestObservedPost": {
         "id": "2131479599213351401",
@@ -91,9 +91,9 @@
       "username": "OpenAIDevs",
       "userId": "1633874951508721686",
       "sinceId": "2131537032006762719",
-      "lastCheckedAt": "2026-12-12T01:16:43.853Z",
-      "lastSuccessAt": "2026-12-12T01:16:43.853Z",
-      "lastRunStatus": "checked-7-posts",
+      "lastCheckedAt": "2026-12-12T15:39:05.467Z",
+      "lastSuccessAt": "2026-12-12T15:39:05.467Z",
+      "lastRunStatus": "checked-0-posts",
       "postsScanned": 19,
       "latestObservedPost": {
         "id": "2131537032006762719",
@@ -107,17 +107,17 @@
     "dkundel": {
       "username": "dkundel",
       "userId": "53388766",
-      "sinceId": "2131547256130261230",
-      "lastCheckedAt": "2026-12-12T01:16:44.755Z",
-      "lastSuccessAt": "2026-12-12T01:16:44.755Z",
-      "lastRunStatus": "checked-14-posts",
-      "postsScanned": 25,
+      "sinceId": "2131711735753323001",
+      "lastCheckedAt": "2026-12-12T15:39:07.331Z",
+      "lastSuccessAt": "2026-12-12T15:39:07.331Z",
+      "lastRunStatus": "checked-10-posts",
+      "postsScanned": 35,
       "latestObservedPost": {
-        "id": "2131547256130261230",
-        "canonicalId": "2131547256130261230",
-        "text": "@reach_vb Anything from @petergostev",
-        "createdAt": "2026-12-12T00:30:42.000Z",
-        "url": "https://x.com/dkundel/status/2131547256130261230",
+        "id": "2131711735753323001",
+        "canonicalId": "2131711735753323001",
+        "text": "@theo I first thought that was a tower pc but no it's a box fan 🤣",
+        "createdAt": "2026-12-12T11:24:17.000Z",
+        "url": "https://x.com/dkundel/status/2131711735753323001",
         "media": []
       }
     }
@@ -125,9 +125,44 @@
   "lastRunStatus": "checked-6-accounts",
   "matches": [
     {
+      "version": "0a6e9f1553f7f36eb205b87d52fac9eb253b8cea2404254e48b9de6ce7d7c28c",
+      "id": "2131602423676641488",
+      "canonicalId": "2131602423676641488",
+      "text": "Happy GPT-6.3 Astra day. Reset landed. https://t.co/OX5wriCWkq",
+      "createdAt": "2026-12-12T04:09:55.000Z",
+      "url": "https://x.com/thsottiaux/status/2131602423676641488",
+      "media": [
+        {
+          "mediaKey": "2131602312133251072",
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2131602312133251072/vid/avc1/1920x1080/sUVl0M6YWMsZoZP5.mp4?tag=29",
+          "previewImageUrl": "https://pbs.twimg.com/amplify_video_thumb/2131602312133251072/img/emB2vOt5EBqcwRtz.jpg",
+          "altText": null
+        }
+      ],
+      "detectedAt": "2026-12-12T15:39:01.582Z",
+      "events": [
+        {
+          "type": "reset",
+          "status": "completed",
+          "evidence": "Reset landed",
+          "time": {
+            "kind": "observed",
+            "start": "2026-12-12T04:09:55.000Z",
+            "end": null,
+            "evidence": "Reset landed",
+            "note": "使用公告发布时间；不代表账户实际到账时刻"
+          }
+        }
+      ],
+      "channels": [
+        "github-actions"
+      ],
+      "notifiedAt": "2026-12-12T15:39:07.335Z"
+    },
+    {
       "version": "daa96528cf68c40a3a04a44668404b7132c3c71b6ff31cdc3e6fe4519d7e8185",
       "id": "2131494304573215049",
-      "canonicalId": "2131494304573215049",
       "text": "Fun fact, 3X usage for GPT-6.3 Astra means that the resets hit 3X harder 👀 \n\nAnother fun fact, today is OpenAI's 11th birthday. It's December 11. Tweet went out at 11:11.\n\nTwo reasons to celebrate. Reset lands by 8pm PST. Enjoy. https://t.co/tEHTZRENg4",
       "createdAt": "2026-12-11T21:00:18.000Z",
       "url": "https://x.com/thsottiaux/status/2131494304573215049",
@@ -166,10 +201,10 @@
           }
         }
       ],
+      "notifiedAt": "2026-12-12T01:16:44.762Z",
       "channels": [
         "github-actions"
-      ],
-      "notifiedAt": "2026-12-12T01:16:44.762Z"
+      ]
     },
     {
       "version": "4371f541e68dd53ec046b50f2d177fcb55196ee8ffc1c08ce96f57048bcc79cf",
@@ -390,7 +425,30 @@
     "2131539566373064938": "b9063deb1baa7808137e1ff6e316edce9b668d789af2e91d64d1c9b112735bf9",
     "2131542940052787482": "eeccfe7470b1395de497f61fd8576714d954a1358a9d57a7271220c5f8f5a364",
     "2131544717083160959": "5e8462204039819735c6f57d2f7bd4dd6cfdbe41e8c282f14beb28cdfcae9b74",
-    "2131547256130261230": "9426e6d927aafe775b58f37fcaabc2ce4872e9bd6be9aad970926342f77a1cfe"
+    "2131547256130261230": "9426e6d927aafe775b58f37fcaabc2ce4872e9bd6be9aad970926342f77a1cfe",
+    "2131575519003165157": "aabe5f688fd1fc0dffcd9faec5cb6eaeb8774e6c00259b1fb70893934df9fc38",
+    "2131577990144569588": "556bf8d7cb623f5fd246dacdff32514001bc7ac14294ef4226c1c60fb3004ca3",
+    "2131602423676641488": "0a6e9f1553f7f36eb205b87d52fac9eb253b8cea2404254e48b9de6ce7d7c28c",
+    "2131604665330745766": "9a0ac455fa99f20e842c01d30b1eb62bc1962001867a8afdc7de74ff0fd44e5e",
+    "2131605063332397160": "cbc3264e1a2892fac797dc454ad53e36b1bd79cf588d5ce2f2a5d08c4d8786c2",
+    "2131631435949961222": "636640773a5694511568e556ebc8dcf2f03a3aafc556bbe4220324ab2fcb2dc4",
+    "2131633993280053410": "852918e9495b2d89ec2b12ffc7c02aba1bc316a5202d32a65cc8bf0e8d56279a",
+    "2131634402371518654": "6b31256156d65e4b2c5bea17587fe494daf2b2a92bb118f0957ac4d63132a5be",
+    "2131669589620891663": "08e6d36690a77835b75f7524711e06c6f675785fe4f62cfc404b6581b582fb08",
+    "2131559038760767817": "d41e3fd1f973c3bc9b391e675f261234f48fd8eb93e53bfc9ba46738c6736fe3",
+    "2131569901655429287": "38b01d5a19d6cacd9c2ab7193043114ef0480df7c72ad25bc1dd9dc82368b3ac",
+    "2131570395572842785": "f4ee7b25fd319e835b00bf1416e3d6f1a8bfd3d81542304884335d3de40c8bb0",
+    "2131577438459383833": "3c8e36d920ed4478466c33d723fa04f3cadc1ae83d891cbe2b802b755dcfb99a",
+    "2131659570992890250": "65872b3e3f85a2d665db93afde9b4e81c45a7c0aa281490cacdba7269827e7fb",
+    "2131659855656112506": "3a89a7813cf83b419884f964d492e29d8e068e193960cb7fb5ce9d0bf53dce73",
+    "2131660200109043833": "60e946fdbd28286f88ea8ebf8275307a39212e4a3a0476c41747aa8c854ad53a",
+    "2131660372839166317": "f697af420e3365844b6729ed9963e35056dc036490d782a8e9fd65b47f844ac5",
+    "2131660700917362844": "491e78abed075b54bca360d80100f0c8772967f0d29256038f00ff3f9b9cfc4b",
+    "2131665391638454751": "11148cfbaa53527c605c57fde8ec8e58db382e70386195ac0d6a7e4d754ddcc8",
+    "2131700440530395623": "1fb08233befc3e3d8f5d316fb460e6f708e9c69370153fda7b87318446070e44",
+    "2131702208941232232": "1c1866634927f42b75cf18fc60aaf7330b32e39a62690acb75058062798e4da5",
+    "2131704985528472036": "682c11e1b860d93bb819d0d7f581b5e9c20e9a7b5c548659a1f21ded7070f3d3",
+    "2131711735753323001": "e02ea5280982a8e45c4a4e0f5e092b29285b65a3addef5da0113005bdc42b06d"
   },
   "eventParserVersion": 5
 }
