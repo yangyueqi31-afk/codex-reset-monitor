@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-13T21:21:15.782Z",
+  "updatedAt": "2026-12-14T09:34:34.680Z",
   "username": "thsottiaux",
   "keyword": "reset",
   "monitor": {
     "provider": "fxembed",
-    "lastCheckedAt": "2026-12-13T21:21:15.771Z",
-    "lastSuccessAt": "2026-12-13T21:21:15.771Z",
+    "lastCheckedAt": "2026-12-14T09:34:34.675Z",
+    "lastSuccessAt": "2026-12-14T09:34:34.675Z",
     "lastRunStatus": "checked-6-accounts"
   },
   "latestObservedPost": {
-    "id": "2132189145804198219",
-    "text": "just in time to explore over the holidays!",
-    "url": "https://x.com/gdb/status/2132189145804198219",
-    "postCreatedAt": "2026-12-13T19:01:21.000Z"
+    "id": "2132383076655477167",
+    "text": "@follistatindev @xQc @AnthropicAI @claudeai That was Thariq lol",
+    "url": "https://x.com/thsottiaux/status/2132383076655477167",
+    "postCreatedAt": "2026-12-14T07:51:57.000Z"
   },
   "latest": {
     "reset": {
