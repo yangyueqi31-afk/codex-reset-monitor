@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-15T07:00:21.531Z",
+  "updatedAt": "2026-12-16T02:52:52.469Z",
   "username": "thsottiaux",
   "keyword": "reset",
   "monitor": {
     "provider": "fxembed",
-    "lastCheckedAt": "2026-12-15T07:00:21.527Z",
-    "lastSuccessAt": "2026-12-15T07:00:21.527Z",
-    "lastRunStatus": "checked-6-accounts"
+    "lastCheckedAt": "2026-12-16T02:52:51.788Z",
+    "lastSuccessAt": "2026-12-16T02:52:51.788Z",
+    "lastRunStatus": "degraded-4-of-6-accounts"
   },
   "latestObservedPost": {
-    "id": "2132670615970824583",
-    "text": "free yourself from your keyboard and mouse",
-    "url": "https://x.com/gdb/status/2132670615970824583",
-    "postCreatedAt": "2026-12-15T02:54:32.000Z"
+    "id": "2133009933968740546",
+    "text": "@saltyAom on a more serious note, i very much agree this is what technology should be, and i am confident we will also find a way to use AI to make lots of cheap ram!",
+    "url": "https://x.com/sama/status/2133009933968740546",
+    "postCreatedAt": "2026-12-16T01:22:52.000Z"
   },
   "latest": {
     "reset": {
