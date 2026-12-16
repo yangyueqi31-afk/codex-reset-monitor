@@ -15,9 +15,9 @@
       "username": "thsottiaux",
       "userId": "1953337039510003712",
       "sinceId": "2133034930909409477",
-      "lastCheckedAt": "2026-12-16T13:46:55.829Z",
-      "lastSuccessAt": "2026-12-16T13:46:55.829Z",
-      "lastRunStatus": "checked-4-posts",
+      "lastCheckedAt": "2026-12-16T21:57:06.722Z",
+      "lastSuccessAt": "2026-12-16T21:57:06.722Z",
+      "lastRunStatus": "checked-0-posts",
       "postsScanned": 114,
       "latestObservedPost": {
         "id": "2133034930909409477",
@@ -32,8 +32,8 @@
       "username": "sama",
       "userId": "1605",
       "sinceId": "2133009933968740546",
-      "lastCheckedAt": "2026-12-16T13:46:56.889Z",
-      "lastSuccessAt": "2026-12-16T13:46:56.889Z",
+      "lastCheckedAt": "2026-12-16T21:57:07.466Z",
+      "lastSuccessAt": "2026-12-16T21:57:07.466Z",
       "lastRunStatus": "checked-0-posts",
       "postsScanned": 44,
       "latestObservedPost": {
@@ -49,8 +49,8 @@
       "username": "gdb",
       "userId": "162124540",
       "sinceId": "2132974166089359449",
-      "lastCheckedAt": "2026-12-16T13:46:57.936Z",
-      "lastSuccessAt": "2026-12-16T13:46:57.936Z",
+      "lastCheckedAt": "2026-12-16T21:57:08.418Z",
+      "lastSuccessAt": "2026-12-16T21:57:08.418Z",
       "lastRunStatus": "checked-0-posts",
       "postsScanned": 48,
       "latestObservedPost": {
@@ -66,8 +66,8 @@
       "username": "OpenAI",
       "userId": "4398626122",
       "sinceId": "2132963443158511930",
-      "lastCheckedAt": "2026-12-16T13:46:59.822Z",
-      "lastSuccessAt": "2026-12-16T13:46:59.822Z",
+      "lastCheckedAt": "2026-12-16T21:57:09.209Z",
+      "lastSuccessAt": "2026-12-16T21:57:09.209Z",
       "lastRunStatus": "checked-0-posts",
       "postsScanned": 38,
       "latestObservedPost": {
@@ -90,17 +90,17 @@
     "openaidevs": {
       "username": "OpenAIDevs",
       "userId": "1633874951508721686",
-      "sinceId": "2132935820952903710",
-      "lastCheckedAt": "2026-12-16T13:47:00.974Z",
-      "lastSuccessAt": "2026-12-16T13:47:00.974Z",
-      "lastRunStatus": "checked-0-posts",
-      "postsScanned": 28,
+      "sinceId": "2133268244849184933",
+      "lastCheckedAt": "2026-12-16T21:57:10.907Z",
+      "lastSuccessAt": "2026-12-16T21:57:10.907Z",
+      "lastRunStatus": "checked-3-posts",
+      "postsScanned": 31,
       "latestObservedPost": {
-        "id": "2132935820952903710",
-        "canonicalId": "2132935820952903710",
-        "text": "When you submit a plugin, we automatically validate your plugin’s metadata and skills and retain previous review decisions across submissions.\n\nYou can also stage changes to OAuth settings and MCP server URLs while your existing plugin stays live.\n\nBuilding your first plugin? Get started with our updated developer docs:\n\nhttps://t.co/58nDWh0EG8\n\nAlready published one? Learn how to track adoption, retention, and performance: \n\nhttps://t.co/PLP3tJ3673",
-        "createdAt": "2026-12-15T20:28:22.000Z",
-        "url": "https://x.com/OpenAIDevs/status/2132935820952903710",
+        "id": "2133268244849184933",
+        "canonicalId": "2133268244849184933",
+        "text": "A separate AI reviewer checks eligible actions against your request and workspace policies.\n\nIf approved, Codex keeps working. If declined, Codex can try a safer approach or pause for input.\n\nPrefer to review actions yourself? Select “Ask for approval” below the composer.\n\nhttps://t.co/mtGxMIjsfG",
+        "createdAt": "2026-12-16T18:29:18.000Z",
+        "url": "https://x.com/OpenAIDevs/status/2133268244849184933",
         "media": []
       }
     },
@@ -108,9 +108,9 @@
       "username": "dkundel",
       "userId": "53388766",
       "sinceId": "2133175031236538538",
-      "lastCheckedAt": "2026-12-16T13:47:03.181Z",
-      "lastSuccessAt": "2026-12-16T13:47:03.181Z",
-      "lastRunStatus": "checked-4-posts",
+      "lastCheckedAt": "2026-12-16T21:57:12.374Z",
+      "lastSuccessAt": "2026-12-16T21:57:12.374Z",
+      "lastRunStatus": "checked-0-posts",
       "postsScanned": 46,
       "latestObservedPost": {
         "id": "2133175031236538538",
@@ -573,7 +573,10 @@
     "2132796836737896908": "e6aea138833b11453d8400e887eaecd1409f70ad4d841e605a0304bac7442567",
     "2132877938924372227": "09ad66bebd357ee829b2b1bf664e8d816bdd05f25dea6a36af575e6c17ed2e3c",
     "2132938327355797523": "5fbc40bc7407d53c9c9c252447d32511374217ce4d7b3f740ecd8fc9c4fffc76",
-    "2133175031236538538": "428e20c3d30e344bd598f0cca98df6e570698ae442703502ffe6fea73351de6b"
+    "2133175031236538538": "428e20c3d30e344bd598f0cca98df6e570698ae442703502ffe6fea73351de6b",
+    "2133265786143658143": "b013e579855cdca3d52ae860040f2c317aeeeee9ccd4cbf65e0bf56f2d501224",
+    "2133268232807358505": "a1558d5a63717238f17c19b6aa9458468a732f5b7601f63823ab8f7e034dd3f6",
+    "2133268244849184933": "bd800504cf44776921436a4737281a0b57b6c218c91333227d327be94fce2b26"
   },
   "eventParserVersion": 5
 }
