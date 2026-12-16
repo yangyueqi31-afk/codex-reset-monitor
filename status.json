@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16T02:52:52.469Z",
+  "updatedAt": "2026-12-16T13:47:03.185Z",
   "username": "thsottiaux",
   "keyword": "reset",
   "monitor": {
     "provider": "fxembed",
-    "lastCheckedAt": "2026-12-16T02:52:51.788Z",
-    "lastSuccessAt": "2026-12-16T02:52:51.788Z",
-    "lastRunStatus": "degraded-4-of-6-accounts"
+    "lastCheckedAt": "2026-12-16T13:47:03.181Z",
+    "lastSuccessAt": "2026-12-16T13:47:03.181Z",
+    "lastRunStatus": "checked-6-accounts"
   },
   "latestObservedPost": {
-    "id": "2133009933968740546",
-    "text": "@saltyAom on a more serious note, i very much agree this is what technology should be, and i am confident we will also find a way to use AI to make lots of cheap ram!",
-    "url": "https://x.com/sama/status/2133009933968740546",
-    "postCreatedAt": "2026-12-16T01:22:52.000Z"
+    "id": "2133175031236538538",
+    "text": "Wondering how @Dimillian is doing all these killer scenes? He's sharing a wealth of knowledge and prompts here: https://t.co/sVknD9FDSq",
+    "url": "https://x.com/dkundel/status/2133175031236538538",
+    "postCreatedAt": "2026-12-16T12:18:54.000Z"
   },
   "latest": {
     "reset": {
