@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16T21:57:12.377Z",
+  "updatedAt": "2026-12-17T02:01:57.252Z",
   "username": "thsottiaux",
   "keyword": "reset",
   "monitor": {
     "provider": "fxembed",
-    "lastCheckedAt": "2026-12-16T21:57:12.374Z",
-    "lastSuccessAt": "2026-12-16T21:57:12.374Z",
+    "lastCheckedAt": "2026-12-17T02:01:57.249Z",
+    "lastSuccessAt": "2026-12-17T02:01:57.249Z",
     "lastRunStatus": "checked-6-accounts"
   },
   "latestObservedPost": {
-    "id": "2133268244849184933",
-    "text": "A separate AI reviewer checks eligible actions against your request and workspace policies.\n\nIf approved, Codex keeps working. If declined, Codex can try a safer approach or pause for input.\n\nPrefer to review actions yourself? Select “Ask for approval” below the composer.\n\nhttps://t.co/mtGxMIjsfG",
-    "url": "https://x.com/OpenAIDevs/status/2133268244849184933",
-    "postCreatedAt": "2026-12-16T18:29:18.000Z"
+    "id": "2133345435494523380",
+    "text": "@amorriscode Welcome back",
+    "url": "https://x.com/thsottiaux/status/2133345435494523380",
+    "postCreatedAt": "2026-12-16T23:36:02.000Z"
   },
   "latest": {
     "reset": {
