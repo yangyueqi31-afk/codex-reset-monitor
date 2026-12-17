@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T15:12:38.996Z",
+  "updatedAt": "2026-12-17T19:45:03.339Z",
   "username": "thsottiaux",
   "keyword": "reset",
   "monitor": {
     "provider": "fxembed",
-    "lastCheckedAt": "2026-12-17T15:12:38.994Z",
-    "lastSuccessAt": "2026-12-17T15:12:38.994Z",
-    "lastRunStatus": "degraded-5-of-6-accounts"
+    "lastCheckedAt": "2026-12-17T19:45:03.335Z",
+    "lastSuccessAt": "2026-12-17T19:45:03.335Z",
+    "lastRunStatus": "checked-6-accounts"
   },
   "latestObservedPost": {
-    "id": "2133475644382355720",
-    "text": "I love this educational use case ❤️",
-    "url": "https://x.com/dkundel/status/2133475644382355720",
-    "postCreatedAt": "2026-12-17T08:13:26.000Z"
+    "id": "2133642033437065443",
+    "text": "Send this to your admin",
+    "url": "https://x.com/thsottiaux/status/2133642033437065443",
+    "postCreatedAt": "2026-12-17T19:14:36.000Z"
   },
   "latest": {
     "reset": {
