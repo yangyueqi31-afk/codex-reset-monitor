@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T19:45:03.339Z",
+  "updatedAt": "2026-12-17T23:07:31.173Z",
   "username": "thsottiaux",
   "keyword": "reset",
   "monitor": {
     "provider": "fxembed",
-    "lastCheckedAt": "2026-12-17T19:45:03.335Z",
-    "lastSuccessAt": "2026-12-17T19:45:03.335Z",
-    "lastRunStatus": "checked-6-accounts"
+    "lastCheckedAt": "2026-12-17T23:07:31.169Z",
+    "lastSuccessAt": "2026-12-17T23:07:31.169Z",
+    "lastRunStatus": "degraded-5-of-6-accounts"
   },
   "latestObservedPost": {
-    "id": "2133642033437065443",
-    "text": "Send this to your admin",
-    "url": "https://x.com/thsottiaux/status/2133642033437065443",
-    "postCreatedAt": "2026-12-17T19:14:36.000Z"
+    "id": "2133690825628688765",
+    "text": "The @ExaAILabs plugin brings agentic web search to ChatGPT and Codex.\n\n@jeeyoungk’s team used OpenAI models to build ATLAS, a benchmark for how well agents find answers on the web. https://t.co/LCw1WMBPGw",
+    "url": "https://x.com/OpenAIDevs/status/2133690825628688765",
+    "postCreatedAt": "2026-12-17T22:28:29.000Z"
   },
   "latest": {
     "reset": {

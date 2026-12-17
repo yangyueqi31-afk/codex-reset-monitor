@@ -15,9 +15,9 @@
       "username": "thsottiaux",
       "userId": "1953337039510003712",
       "sinceId": "2133642033437065443",
-      "lastCheckedAt": "2026-12-17T19:44:55.157Z",
-      "lastSuccessAt": "2026-12-17T19:44:55.157Z",
-      "lastRunStatus": "checked-1-posts",
+      "lastCheckedAt": "2026-12-17T23:07:13.918Z",
+      "lastSuccessAt": "2026-12-17T23:07:13.918Z",
+      "lastRunStatus": "checked-0-posts",
       "postsScanned": 121,
       "latestObservedPost": {
         "id": "2133642033437065443",
@@ -32,8 +32,8 @@
       "username": "sama",
       "userId": "1605",
       "sinceId": "2133344816138510499",
-      "lastCheckedAt": "2026-12-17T19:44:56.152Z",
-      "lastSuccessAt": "2026-12-17T19:44:56.152Z",
+      "lastCheckedAt": "2026-12-17T23:07:17.735Z",
+      "lastSuccessAt": "2026-12-17T23:07:17.735Z",
       "lastRunStatus": "checked-0-posts",
       "postsScanned": 48,
       "latestObservedPost": {
@@ -49,8 +49,8 @@
       "username": "gdb",
       "userId": "162124540",
       "sinceId": "2133388226903843134",
-      "lastCheckedAt": "2026-12-17T19:44:56.711Z",
-      "lastSuccessAt": "2026-12-17T19:44:56.711Z",
+      "lastCheckedAt": "2026-12-17T23:07:19.753Z",
+      "lastSuccessAt": "2026-12-17T23:07:19.753Z",
       "lastRunStatus": "checked-0-posts",
       "postsScanned": 50,
       "latestObservedPost": {
@@ -68,7 +68,7 @@
       "sinceId": "2132963443158511930",
       "lastCheckedAt": "2026-12-17T19:44:58.293Z",
       "lastSuccessAt": "2026-12-17T19:44:58.293Z",
-      "lastRunStatus": "checked-0-posts",
+      "lastRunStatus": "collection-failed",
       "postsScanned": 38,
       "latestObservedPost": {
         "id": "2132963443158511930",
@@ -90,26 +90,34 @@
     "openaidevs": {
       "username": "OpenAIDevs",
       "userId": "1633874951508721686",
-      "sinceId": "2133268244849184933",
-      "lastCheckedAt": "2026-12-17T19:45:00.234Z",
-      "lastSuccessAt": "2026-12-17T19:45:00.234Z",
-      "lastRunStatus": "checked-0-posts",
-      "postsScanned": 31,
+      "sinceId": "2133690825628688765",
+      "lastCheckedAt": "2026-12-17T23:07:27.396Z",
+      "lastSuccessAt": "2026-12-17T23:07:27.396Z",
+      "lastRunStatus": "checked-1-posts",
+      "postsScanned": 32,
       "latestObservedPost": {
-        "id": "2133268244849184933",
-        "canonicalId": "2133268244849184933",
-        "text": "A separate AI reviewer checks eligible actions against your request and workspace policies.\n\nIf approved, Codex keeps working. If declined, Codex can try a safer approach or pause for input.\n\nPrefer to review actions yourself? Select “Ask for approval” below the composer.\n\nhttps://t.co/mtGxMIjsfG",
-        "createdAt": "2026-12-16T18:29:18.000Z",
-        "url": "https://x.com/OpenAIDevs/status/2133268244849184933",
-        "media": []
+        "id": "2133690825628688765",
+        "canonicalId": "2133690825628688765",
+        "text": "The @ExaAILabs plugin brings agentic web search to ChatGPT and Codex.\n\n@jeeyoungk’s team used OpenAI models to build ATLAS, a benchmark for how well agents find answers on the web. https://t.co/LCw1WMBPGw",
+        "createdAt": "2026-12-17T22:28:29.000Z",
+        "url": "https://x.com/OpenAIDevs/status/2133690825628688765",
+        "media": [
+          {
+            "mediaKey": "2133690705034059776",
+            "type": "video",
+            "url": "https://video.twimg.com/amplify_video/2133690705034059776/vid/avc1/1920x1080/x7FKOqlZFcz_X9nO.mp4?tag=16",
+            "previewImageUrl": "https://pbs.twimg.com/media/HZxknmEboAAekE4.jpg",
+            "altText": null
+          }
+        ]
       }
     },
     "dkundel": {
       "username": "dkundel",
       "userId": "53388766",
       "sinceId": "2133475644382355720",
-      "lastCheckedAt": "2026-12-17T19:45:03.335Z",
-      "lastSuccessAt": "2026-12-17T19:45:03.335Z",
+      "lastCheckedAt": "2026-12-17T23:07:31.169Z",
+      "lastSuccessAt": "2026-12-17T23:07:31.169Z",
       "lastRunStatus": "checked-0-posts",
       "postsScanned": 47,
       "latestObservedPost": {
@@ -122,7 +130,7 @@
       }
     }
   },
-  "lastRunStatus": "checked-6-accounts",
+  "lastRunStatus": "degraded-5-of-6-accounts",
   "matches": [
     {
       "version": "0a6e9f1553f7f36eb205b87d52fac9eb253b8cea2404254e48b9de6ce7d7c28c",
@@ -590,7 +598,8 @@
     "2133473420990136781": "334c365505385f4406e49e3e2c5f842ea93488e2ae9b9f7fb0d010db4056840c",
     "2133388226903843134": "f68360ab74adf3559094978db4c07766b3cec713530d17c865846f74171eea6f",
     "2133475644382355720": "4339b2ca1137316890bdf5273d5a5eb8c76f46954bf561068aa5d226f5ae5217",
-    "2133642033437065443": "bf5d9f6999f547ada66b3e5cb4196f627a769acee71c6878bacd6a9727b7ef92"
+    "2133642033437065443": "bf5d9f6999f547ada66b3e5cb4196f627a769acee71c6878bacd6a9727b7ef92",
+    "2133690825628688765": "241b274303cdff24222bd80189605f5aa11bd50e963b102a3e9e8dd3101b83a4"
   },
   "eventParserVersion": 5
 }
