@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18T14:59:16.468Z",
+  "updatedAt": "2026-12-18T19:34:37.527Z",
   "username": "thsottiaux",
   "keyword": "reset",
   "monitor": {
     "provider": "fxembed",
-    "lastCheckedAt": "2026-12-18T14:59:16.464Z",
-    "lastSuccessAt": "2026-12-18T14:59:16.464Z",
+    "lastCheckedAt": "2026-12-18T19:34:37.524Z",
+    "lastSuccessAt": "2026-12-18T19:34:37.524Z",
     "lastRunStatus": "checked-6-accounts"
   },
   "latestObservedPost": {
-    "id": "2133860048413806668",
-    "text": "@ajambrosino @romainhuet Still trying to have @romainhuet do a demo while skydiving 🤣",
-    "url": "https://x.com/dkundel/status/2133860048413806668",
-    "postCreatedAt": "2026-12-18T09:40:55.000Z"
+    "id": "2134009320413020164",
+    "text": "@ChatGPT Ask skydive to do this for you",
+    "url": "https://x.com/thsottiaux/status/2134009320413020164",
+    "postCreatedAt": "2026-12-18T19:34:04.000Z"
   },
   "latest": {
     "reset": {
