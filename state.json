@@ -14,34 +14,34 @@
     "thsottiaux": {
       "username": "thsottiaux",
       "userId": "1953337039510003712",
-      "sinceId": "2133642033437065443",
-      "lastCheckedAt": "2026-12-17T23:07:13.918Z",
-      "lastSuccessAt": "2026-12-17T23:07:13.918Z",
-      "lastRunStatus": "checked-0-posts",
-      "postsScanned": 121,
+      "sinceId": "2133735828254077216",
+      "lastCheckedAt": "2026-12-18T02:11:05.535Z",
+      "lastSuccessAt": "2026-12-18T02:11:05.535Z",
+      "lastRunStatus": "checked-1-posts",
+      "postsScanned": 122,
       "latestObservedPost": {
-        "id": "2133642033437065443",
-        "canonicalId": "2133642033437065443",
-        "text": "Send this to your admin",
-        "createdAt": "2026-12-17T19:14:36.000Z",
-        "url": "https://x.com/thsottiaux/status/2133642033437065443",
+        "id": "2133735828254077216",
+        "canonicalId": "2133735828254077216",
+        "text": "So many tokens, such little time",
+        "createdAt": "2026-12-18T01:27:19.000Z",
+        "url": "https://x.com/thsottiaux/status/2133735828254077216",
         "media": []
       }
     },
     "sama": {
       "username": "sama",
       "userId": "1605",
-      "sinceId": "2133344816138510499",
-      "lastCheckedAt": "2026-12-17T23:07:17.735Z",
-      "lastSuccessAt": "2026-12-17T23:07:17.735Z",
-      "lastRunStatus": "checked-0-posts",
-      "postsScanned": 48,
+      "sinceId": "2133734715400016060",
+      "lastCheckedAt": "2026-12-18T02:11:06.684Z",
+      "lastSuccessAt": "2026-12-18T02:11:06.684Z",
+      "lastRunStatus": "checked-1-posts",
+      "postsScanned": 49,
       "latestObservedPost": {
-        "id": "2133344816138510499",
-        "canonicalId": "2133344816138510499",
-        "text": "@scaling01 i am in a holiday mood\n\nwhat would you like",
-        "createdAt": "2026-12-16T23:33:34.000Z",
-        "url": "https://x.com/sama/status/2133344816138510499",
+        "id": "2133734715400016060",
+        "canonicalId": "2133734715400016060",
+        "text": "@Bencera very cool to see",
+        "createdAt": "2026-12-18T01:22:53.000Z",
+        "url": "https://x.com/sama/status/2133734715400016060",
         "media": []
       }
     },
@@ -49,8 +49,8 @@
       "username": "gdb",
       "userId": "162124540",
       "sinceId": "2133388226903843134",
-      "lastCheckedAt": "2026-12-17T23:07:19.753Z",
-      "lastSuccessAt": "2026-12-17T23:07:19.753Z",
+      "lastCheckedAt": "2026-12-18T02:11:07.218Z",
+      "lastSuccessAt": "2026-12-18T02:11:07.218Z",
       "lastRunStatus": "checked-0-posts",
       "postsScanned": 50,
       "latestObservedPost": {
@@ -65,35 +65,27 @@
     "openai": {
       "username": "OpenAI",
       "userId": "4398626122",
-      "sinceId": "2132963443158511930",
-      "lastCheckedAt": "2026-12-17T19:44:58.293Z",
-      "lastSuccessAt": "2026-12-17T19:44:58.293Z",
-      "lastRunStatus": "collection-failed",
-      "postsScanned": 38,
+      "sinceId": "2133672576673026071",
+      "lastCheckedAt": "2026-12-18T02:11:08.219Z",
+      "lastSuccessAt": "2026-12-18T02:11:08.219Z",
+      "lastRunStatus": "checked-1-posts",
+      "postsScanned": 39,
       "latestObservedPost": {
-        "id": "2132963443158511930",
-        "canonicalId": "2132963443158511930",
-        "text": "GPT-6 Cyber reliably achieved code execution on an NGINX test server under heavy load by adapting the exploit as it ran. The original script failed under the same conditions.\n\nWe describe a new exploitation technique called dynamic weird machine programming, where a model customizes an exploit for a live target as it assesses its runtime state. This means an attacker may no longer need to create a single exploit that works across every configuration.\n\nKnowing how reliably a bug can be exploited across real deployments helps defenders decide what to patch first. We use a rough equation to estimate impact: how reliably the exploit works × how many systems are exposed × how important those systems are.\n\nIf AI makes exploits faster to adapt, attackers may be able to reach more systems sooner. Defenders can use the same capabilities to test which of their systems are exposed and prioritize fixes.\n\nWe outline what the NGINX test taught us about assessing real-world risk and how we helped address the vulnerability: https://t.co/wkwXckNGVt",
-        "createdAt": "2026-12-15T22:18:08.000Z",
-        "url": "https://x.com/OpenAI/status/2132963443158511930",
-        "media": [
-          {
-            "mediaKey": "2132960471305113600",
-            "type": "photo",
-            "url": "https://pbs.twimg.com/media/HZnMP2wXUAA4cVe.jpg?name=orig",
-            "previewImageUrl": null,
-            "altText": null
-          }
-        ]
+        "id": "2133672576673026071",
+        "canonicalId": "2133672576673026071",
+        "text": "We’re publishing our first Public Benefit Impact Report that shows how we’re working toward our mission of ensuring AGI benefits all of humanity. \n\nIt describes progress against four objectives:\n- Advance the AI frontier for humanity\n- Broadly distribute AI’s benefits\n- Protect people and preserve human control\n- Grow responsibly\n\nWe’re releasing this report annually and continuing to evolve how we measure and communicate our impact.\n\nhttps://t.co/hTpwB1qdQy",
+        "createdAt": "2026-12-17T21:15:58.000Z",
+        "url": "https://x.com/OpenAI/status/2133672576673026071",
+        "media": []
       }
     },
     "openaidevs": {
       "username": "OpenAIDevs",
       "userId": "1633874951508721686",
       "sinceId": "2133690825628688765",
-      "lastCheckedAt": "2026-12-17T23:07:27.396Z",
-      "lastSuccessAt": "2026-12-17T23:07:27.396Z",
-      "lastRunStatus": "checked-1-posts",
+      "lastCheckedAt": "2026-12-18T02:11:09.051Z",
+      "lastSuccessAt": "2026-12-18T02:11:09.051Z",
+      "lastRunStatus": "checked-0-posts",
       "postsScanned": 32,
       "latestObservedPost": {
         "id": "2133690825628688765",
@@ -116,8 +108,8 @@
       "username": "dkundel",
       "userId": "53388766",
       "sinceId": "2133475644382355720",
-      "lastCheckedAt": "2026-12-17T23:07:31.169Z",
-      "lastSuccessAt": "2026-12-17T23:07:31.169Z",
+      "lastCheckedAt": "2026-12-18T02:11:10.414Z",
+      "lastSuccessAt": "2026-12-18T02:11:10.414Z",
       "lastRunStatus": "checked-0-posts",
       "postsScanned": 47,
       "latestObservedPost": {
@@ -130,7 +122,7 @@
       }
     }
   },
-  "lastRunStatus": "degraded-5-of-6-accounts",
+  "lastRunStatus": "checked-6-accounts",
   "matches": [
     {
       "version": "0a6e9f1553f7f36eb205b87d52fac9eb253b8cea2404254e48b9de6ce7d7c28c",
@@ -599,7 +591,10 @@
     "2133388226903843134": "f68360ab74adf3559094978db4c07766b3cec713530d17c865846f74171eea6f",
     "2133475644382355720": "4339b2ca1137316890bdf5273d5a5eb8c76f46954bf561068aa5d226f5ae5217",
     "2133642033437065443": "bf5d9f6999f547ada66b3e5cb4196f627a769acee71c6878bacd6a9727b7ef92",
-    "2133690825628688765": "241b274303cdff24222bd80189605f5aa11bd50e963b102a3e9e8dd3101b83a4"
+    "2133690825628688765": "241b274303cdff24222bd80189605f5aa11bd50e963b102a3e9e8dd3101b83a4",
+    "2133735828254077216": "2122248eb8f56d25878ef1619738b3540aee7d72e5195cc45d4516976569aa51",
+    "2133734715400016060": "ce8288f029c8760bd01825d28e26e3035dda01da8a3f88b4d954ac9a34351091",
+    "2133672576673026071": "e6f4647dd5af0e671fa42e380a07ce8758bcedfb916b81ce8ce06ea5a0ef9133"
   },
   "eventParserVersion": 5
 }
