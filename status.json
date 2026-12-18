@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18T08:11:33.331Z",
+  "updatedAt": "2026-12-18T14:59:16.468Z",
   "username": "thsottiaux",
   "keyword": "reset",
   "monitor": {
     "provider": "fxembed",
-    "lastCheckedAt": "2026-12-18T08:11:33.327Z",
-    "lastSuccessAt": "2026-12-18T08:11:33.327Z",
+    "lastCheckedAt": "2026-12-18T14:59:16.464Z",
+    "lastSuccessAt": "2026-12-18T14:59:16.464Z",
     "lastRunStatus": "checked-6-accounts"
   },
   "latestObservedPost": {
-    "id": "2133735828254077216",
-    "text": "So many tokens, such little time",
-    "url": "https://x.com/thsottiaux/status/2133735828254077216",
-    "postCreatedAt": "2026-12-18T01:27:19.000Z"
+    "id": "2133860048413806668",
+    "text": "@ajambrosino @romainhuet Still trying to have @romainhuet do a demo while skydiving 🤣",
+    "url": "https://x.com/dkundel/status/2133860048413806668",
+    "postCreatedAt": "2026-12-18T09:40:55.000Z"
   },
   "latest": {
     "reset": {
