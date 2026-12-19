@@ -15,9 +15,9 @@
       "username": "thsottiaux",
       "userId": "1953337039510003712",
       "sinceId": "2134015428137558171",
-      "lastCheckedAt": "2026-12-18T23:01:49.255Z",
-      "lastSuccessAt": "2026-12-18T23:01:49.255Z",
-      "lastRunStatus": "checked-3-posts",
+      "lastCheckedAt": "2026-12-19T01:58:40.623Z",
+      "lastSuccessAt": "2026-12-19T01:58:40.623Z",
+      "lastRunStatus": "checked-0-posts",
       "postsScanned": 128,
       "latestObservedPost": {
         "id": "2134015428137558171",
@@ -32,8 +32,8 @@
       "username": "sama",
       "userId": "1605",
       "sinceId": "2133734715400016060",
-      "lastCheckedAt": "2026-12-18T23:01:49.773Z",
-      "lastSuccessAt": "2026-12-18T23:01:49.773Z",
+      "lastCheckedAt": "2026-12-19T01:58:41.098Z",
+      "lastSuccessAt": "2026-12-19T01:58:41.098Z",
       "lastRunStatus": "checked-0-posts",
       "postsScanned": 49,
       "latestObservedPost": {
@@ -48,17 +48,17 @@
     "gdb": {
       "username": "gdb",
       "userId": "162124540",
-      "sinceId": "2134028025931223136",
-      "lastCheckedAt": "2026-12-18T23:01:51.648Z",
-      "lastSuccessAt": "2026-12-18T23:01:51.648Z",
+      "sinceId": "2134104062589333829",
+      "lastCheckedAt": "2026-12-19T01:58:42.408Z",
+      "lastSuccessAt": "2026-12-19T01:58:42.408Z",
       "lastRunStatus": "checked-1-posts",
-      "postsScanned": 52,
+      "postsScanned": 53,
       "latestObservedPost": {
-        "id": "2134028025931223136",
-        "canonicalId": "2134028025931223136",
-        "text": "yes!",
-        "createdAt": "2026-12-18T20:48:24.000Z",
-        "url": "https://x.com/gdb/status/2134028025931223136",
+        "id": "2134104062589333829",
+        "canonicalId": "2134104062589333829",
+        "text": "hearing from many customers that they're seeing some individuals become \"20-30x engineers\". the models are granting real superpowers to those who maximally explore them and put them to full use.",
+        "createdAt": "2026-12-19T01:50:32.000Z",
+        "url": "https://x.com/gdb/status/2134104062589333829",
         "media": []
       }
     },
@@ -66,9 +66,9 @@
       "username": "OpenAI",
       "userId": "4398626122",
       "sinceId": "2134053666172940345",
-      "lastCheckedAt": "2026-12-18T23:01:53.787Z",
-      "lastSuccessAt": "2026-12-18T23:01:53.787Z",
-      "lastRunStatus": "checked-2-posts",
+      "lastCheckedAt": "2026-12-19T01:58:43.023Z",
+      "lastSuccessAt": "2026-12-19T01:58:43.023Z",
+      "lastRunStatus": "checked-0-posts",
       "postsScanned": 44,
       "latestObservedPost": {
         "id": "2134053666172940345",
@@ -82,17 +82,17 @@
     "openaidevs": {
       "username": "OpenAIDevs",
       "userId": "1633874951508721686",
-      "sinceId": "2134048809529614495",
-      "lastCheckedAt": "2026-12-18T23:01:55.817Z",
-      "lastSuccessAt": "2026-12-18T23:01:55.817Z",
-      "lastRunStatus": "checked-4-posts",
-      "postsScanned": 43,
+      "sinceId": "2134088590619791627",
+      "lastCheckedAt": "2026-12-19T01:58:44.306Z",
+      "lastSuccessAt": "2026-12-19T01:58:44.306Z",
+      "lastRunStatus": "checked-2-posts",
+      "postsScanned": 45,
       "latestObservedPost": {
-        "id": "2134048809529614495",
-        "canonicalId": "2134048809529614495",
-        "text": "Your Dot is always a ⌘ + . away, no matter where you are on your Mac.",
-        "createdAt": "2026-12-18T22:10:59.000Z",
-        "url": "https://x.com/OpenAIDevs/status/2134048809529614495",
+        "id": "2134088590619791627",
+        "canonicalId": "2134088590619791627",
+        "text": "@baseten @OpenAI 🤝",
+        "createdAt": "2026-12-19T00:49:04.000Z",
+        "url": "https://x.com/OpenAIDevs/status/2134088590619791627",
         "media": []
       }
     },
@@ -100,8 +100,8 @@
       "username": "dkundel",
       "userId": "53388766",
       "sinceId": "2133860048413806668",
-      "lastCheckedAt": "2026-12-18T23:01:58.002Z",
-      "lastSuccessAt": "2026-12-18T23:01:58.002Z",
+      "lastCheckedAt": "2026-12-19T01:58:45.850Z",
+      "lastSuccessAt": "2026-12-19T01:58:45.850Z",
       "lastRunStatus": "checked-0-posts",
       "postsScanned": 48,
       "latestObservedPost": {
@@ -611,7 +611,10 @@
     "2134018484606509530": "a08496fca2ad7b39843a8197f4a7be5287de26aff480d4bf1fceedc006436ab5",
     "2134018486599102683": "a5b8efb6e356fb1b75da037682420bb68d4344c6021bb408e0c8021062051489",
     "2134039628982423836": "867da1e2c74aa832bcda3c6c0aa26245b4d5475425ba012357e2791c0d46eb49",
-    "2134048809529614495": "93a3035624f3f4bbb288cdc410ac3765905ee03206d5395be48fe6d87b26db0c"
+    "2134048809529614495": "93a3035624f3f4bbb288cdc410ac3765905ee03206d5395be48fe6d87b26db0c",
+    "2134104062589333829": "1214bccec5fe760da9c6656a342081174e9053cd0aae53b51150026f15a3770b",
+    "2134062999866581381": "36f17151cc0cf0fd952a40deb4e2408fd59fea154b61ec93bdb0fc05768fca83",
+    "2134088590619791627": "d5872e555799c061aecf98a18382da9bd0bbf69f052d53de3cec662563ce36b8"
   },
   "eventParserVersion": 5
 }
