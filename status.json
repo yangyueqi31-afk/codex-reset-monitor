@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-19T20:37:11.713Z",
+  "updatedAt": "2026-12-19T23:28:45.433Z",
   "username": "thsottiaux",
   "keyword": "reset",
   "monitor": {
     "provider": "fxembed",
-    "lastCheckedAt": "2026-12-19T20:37:11.709Z",
-    "lastSuccessAt": "2026-12-19T20:37:11.709Z",
-    "lastRunStatus": "degraded-5-of-6-accounts"
+    "lastCheckedAt": "2026-12-19T23:28:45.430Z",
+    "lastSuccessAt": "2026-12-19T23:28:45.430Z",
+    "lastRunStatus": "checked-6-accounts"
   },
   "latestObservedPost": {
-    "id": "2134234216183603213",
-    "text": "@chefbrent Wild to think less than a year ago we were excited that Codex added markers in Premiere",
-    "url": "https://x.com/dkundel/status/2134234216183603213",
-    "postCreatedAt": "2026-12-19T10:27:43.000Z"
+    "id": "2134413765903069224",
+    "text": "Back to 100%. What will you do this weekend?",
+    "url": "https://x.com/thsottiaux/status/2134413765903069224",
+    "postCreatedAt": "2026-12-19T22:21:11.000Z"
   },
   "latest": {
     "reset": {
