@@ -17,7 +17,7 @@
       "sinceId": "2134177924639232227",
       "lastCheckedAt": "2026-12-19T17:49:40.092Z",
       "lastSuccessAt": "2026-12-19T17:49:40.092Z",
-      "lastRunStatus": "checked-0-posts",
+      "lastRunStatus": "collection-failed",
       "postsScanned": 133,
       "latestObservedPost": {
         "id": "2134177924639232227",
@@ -32,8 +32,8 @@
       "username": "sama",
       "userId": "1605",
       "sinceId": "2133734715400016060",
-      "lastCheckedAt": "2026-12-19T17:49:41.405Z",
-      "lastSuccessAt": "2026-12-19T17:49:41.405Z",
+      "lastCheckedAt": "2026-12-19T20:37:05.503Z",
+      "lastSuccessAt": "2026-12-19T20:37:05.503Z",
       "lastRunStatus": "checked-0-posts",
       "postsScanned": 49,
       "latestObservedPost": {
@@ -49,8 +49,8 @@
       "username": "gdb",
       "userId": "162124540",
       "sinceId": "2134202384939368791",
-      "lastCheckedAt": "2026-12-19T17:49:42.668Z",
-      "lastSuccessAt": "2026-12-19T17:49:42.668Z",
+      "lastCheckedAt": "2026-12-19T20:37:06.903Z",
+      "lastSuccessAt": "2026-12-19T20:37:06.903Z",
       "lastRunStatus": "checked-0-posts",
       "postsScanned": 57,
       "latestObservedPost": {
@@ -66,8 +66,8 @@
       "username": "OpenAI",
       "userId": "4398626122",
       "sinceId": "2134053666172940345",
-      "lastCheckedAt": "2026-12-19T17:49:43.277Z",
-      "lastSuccessAt": "2026-12-19T17:49:43.277Z",
+      "lastCheckedAt": "2026-12-19T20:37:08.167Z",
+      "lastSuccessAt": "2026-12-19T20:37:08.167Z",
       "lastRunStatus": "checked-0-posts",
       "postsScanned": 44,
       "latestObservedPost": {
@@ -83,8 +83,8 @@
       "username": "OpenAIDevs",
       "userId": "1633874951508721686",
       "sinceId": "2134088590619791627",
-      "lastCheckedAt": "2026-12-19T17:49:45.465Z",
-      "lastSuccessAt": "2026-12-19T17:49:45.465Z",
+      "lastCheckedAt": "2026-12-19T20:37:10.277Z",
+      "lastSuccessAt": "2026-12-19T20:37:10.277Z",
       "lastRunStatus": "checked-0-posts",
       "postsScanned": 45,
       "latestObservedPost": {
@@ -100,8 +100,8 @@
       "username": "dkundel",
       "userId": "53388766",
       "sinceId": "2134234216183603213",
-      "lastCheckedAt": "2026-12-19T17:49:46.426Z",
-      "lastSuccessAt": "2026-12-19T17:49:46.426Z",
+      "lastCheckedAt": "2026-12-19T20:37:11.709Z",
+      "lastSuccessAt": "2026-12-19T20:37:11.709Z",
       "lastRunStatus": "checked-0-posts",
       "postsScanned": 53,
       "latestObservedPost": {
@@ -114,7 +114,7 @@
       }
     }
   },
-  "lastRunStatus": "checked-6-accounts",
+  "lastRunStatus": "degraded-5-of-6-accounts",
   "matches": [
     {
       "version": "74273e428b0163f6210a0c0769b7c29b3dcdef3f519d43a60615ed5d8990c6df",
