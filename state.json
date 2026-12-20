@@ -15,8 +15,8 @@
       "username": "thsottiaux",
       "userId": "1953337039510003712",
       "sinceId": "2134458442261926340",
-      "lastCheckedAt": "2026-12-20T18:38:36.195Z",
-      "lastSuccessAt": "2026-12-20T18:38:36.195Z",
+      "lastCheckedAt": "2026-12-20T21:55:17.061Z",
+      "lastSuccessAt": "2026-12-20T21:55:17.061Z",
       "lastRunStatus": "checked-0-posts",
       "postsScanned": 141,
       "latestObservedPost": {
@@ -32,9 +32,9 @@
       "username": "sama",
       "userId": "1605",
       "sinceId": "2134669383285055912",
-      "lastCheckedAt": "2026-12-20T18:38:38.706Z",
-      "lastSuccessAt": "2026-12-20T18:38:38.706Z",
-      "lastRunStatus": "checked-1-posts",
+      "lastCheckedAt": "2026-12-20T21:55:17.721Z",
+      "lastSuccessAt": "2026-12-20T21:55:17.721Z",
+      "lastRunStatus": "checked-0-posts",
       "postsScanned": 53,
       "latestObservedPost": {
         "id": "2134669383285055912",
@@ -48,17 +48,17 @@
     "gdb": {
       "username": "gdb",
       "userId": "162124540",
-      "sinceId": "2134599510777364765",
-      "lastCheckedAt": "2026-12-20T14:20:35.222Z",
-      "lastSuccessAt": "2026-12-20T14:20:35.222Z",
-      "lastRunStatus": "collection-failed",
-      "postsScanned": 59,
+      "sinceId": "2134700180142424413",
+      "lastCheckedAt": "2026-12-20T21:55:19.016Z",
+      "lastSuccessAt": "2026-12-20T21:55:19.016Z",
+      "lastRunStatus": "checked-1-posts",
+      "postsScanned": 60,
       "latestObservedPost": {
-        "id": "2134599510777364765",
-        "canonicalId": "2134599510777364765",
+        "id": "2134700180142424413",
+        "canonicalId": "2134700180142424413",
         "text": "♥️",
-        "createdAt": "2026-12-20T10:39:16.000Z",
-        "url": "https://x.com/gdb/status/2134599510777364765",
+        "createdAt": "2026-12-20T17:19:18.000Z",
+        "url": "https://x.com/gdb/status/2134700180142424413",
         "media": []
       }
     },
@@ -66,8 +66,8 @@
       "username": "OpenAI",
       "userId": "4398626122",
       "sinceId": "2134053666172940345",
-      "lastCheckedAt": "2026-12-20T18:38:40.978Z",
-      "lastSuccessAt": "2026-12-20T18:38:40.978Z",
+      "lastCheckedAt": "2026-12-20T21:55:19.324Z",
+      "lastSuccessAt": "2026-12-20T21:55:19.324Z",
       "lastRunStatus": "checked-0-posts",
       "postsScanned": 44,
       "latestObservedPost": {
@@ -83,8 +83,8 @@
       "username": "OpenAIDevs",
       "userId": "1633874951508721686",
       "sinceId": "2134088590619791627",
-      "lastCheckedAt": "2026-12-20T18:38:42.989Z",
-      "lastSuccessAt": "2026-12-20T18:38:42.989Z",
+      "lastCheckedAt": "2026-12-20T21:55:20.296Z",
+      "lastSuccessAt": "2026-12-20T21:55:20.296Z",
       "lastRunStatus": "checked-0-posts",
       "postsScanned": 45,
       "latestObservedPost": {
@@ -100,9 +100,9 @@
       "username": "dkundel",
       "userId": "53388766",
       "sinceId": "2134547802000965656",
-      "lastCheckedAt": "2026-12-20T14:20:38.913Z",
-      "lastSuccessAt": "2026-12-20T14:20:38.913Z",
-      "lastRunStatus": "collection-failed",
+      "lastCheckedAt": "2026-12-20T21:55:21.043Z",
+      "lastSuccessAt": "2026-12-20T21:55:21.043Z",
+      "lastRunStatus": "checked-0-posts",
       "postsScanned": 54,
       "latestObservedPost": {
         "id": "2134547802000965656",
@@ -114,7 +114,7 @@
       }
     }
   },
-  "lastRunStatus": "degraded-4-of-6-accounts",
+  "lastRunStatus": "checked-6-accounts",
   "matches": [
     {
       "version": "74273e428b0163f6210a0c0769b7c29b3dcdef3f519d43a60615ed5d8990c6df",
@@ -670,7 +670,8 @@
     "2134439210824421458": "9bdaf0df1662d5ed42e61dab1bd9094a3c41943a3301e0ae3a11800bab54ea9a",
     "2134547802000965656": "f3354c975c2cc2bb6d11b1299ba84912847c91e699b3f687daa687df76924b6f",
     "2134599510777364765": "1d7ca50b18f286d7c5aa0391b02034867d268911f4f8c56ef4b47d143f0b3ea3",
-    "2134669383285055912": "fe30213b3ed1e71ab7eb1806b9f2fe89964f2ddea11a3b5e9d49044abfee86f6"
+    "2134669383285055912": "fe30213b3ed1e71ab7eb1806b9f2fe89964f2ddea11a3b5e9d49044abfee86f6",
+    "2134700180142424413": "e9b4ef31a8336b082bc575d68765d254e2acac7abb58bbd8ac04b0ca4d2336ac"
   },
   "eventParserVersion": 5
 }
