@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T14:20:38.921Z",
+  "updatedAt": "2026-12-20T18:38:44.110Z",
   "username": "thsottiaux",
   "keyword": "reset",
   "monitor": {
     "provider": "fxembed",
-    "lastCheckedAt": "2026-12-20T14:20:38.913Z",
-    "lastSuccessAt": "2026-12-20T14:20:38.913Z",
+    "lastCheckedAt": "2026-12-20T18:38:42.989Z",
+    "lastSuccessAt": "2026-12-20T18:38:42.989Z",
     "lastRunStatus": "degraded-4-of-6-accounts"
   },
   "latestObservedPost": {
-    "id": "2134599510777364765",
-    "text": "♥️",
-    "url": "https://x.com/gdb/status/2134599510777364765",
-    "postCreatedAt": "2026-12-20T10:39:16.000Z"
+    "id": "2134669383285055912",
+    "text": "@Deniz_Genlik i don't think i could do a very good job of that",
+    "url": "https://x.com/sama/status/2134669383285055912",
+    "postCreatedAt": "2026-12-20T15:16:55.000Z"
   },
   "latest": {
     "reset": {
