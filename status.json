@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-19T23:28:45.433Z",
+  "updatedAt": "2026-12-20T02:10:31.314Z",
   "username": "thsottiaux",
   "keyword": "reset",
   "monitor": {
     "provider": "fxembed",
-    "lastCheckedAt": "2026-12-19T23:28:45.430Z",
-    "lastSuccessAt": "2026-12-19T23:28:45.430Z",
+    "lastCheckedAt": "2026-12-20T02:10:31.310Z",
+    "lastSuccessAt": "2026-12-20T02:10:31.310Z",
     "lastRunStatus": "checked-6-accounts"
   },
   "latestObservedPost": {
-    "id": "2134413765903069224",
-    "text": "Back to 100%. What will you do this weekend?",
-    "url": "https://x.com/thsottiaux/status/2134413765903069224",
-    "postCreatedAt": "2026-12-19T22:21:11.000Z"
+    "id": "2134461318984094151",
+    "text": "@danintheory Millennials FTW\n\nMassive generation, classy and complex",
+    "url": "https://x.com/sama/status/2134461318984094151",
+    "postCreatedAt": "2026-12-20T01:30:09.000Z"
   },
   "latest": {
     "reset": {
