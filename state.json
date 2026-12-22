@@ -15,9 +15,9 @@
       "username": "thsottiaux",
       "userId": "1953337039510003712",
       "sinceId": "2135269557887451298",
-      "lastCheckedAt": "2026-12-22T10:44:15.368Z",
-      "lastSuccessAt": "2026-12-22T10:44:15.368Z",
-      "lastRunStatus": "checked-11-posts",
+      "lastCheckedAt": "2026-12-22T17:43:45.011Z",
+      "lastSuccessAt": "2026-12-22T17:43:45.011Z",
+      "lastRunStatus": "checked-0-posts",
       "postsScanned": 160,
       "latestObservedPost": {
         "id": "2135269557887451298",
@@ -32,8 +32,8 @@
       "username": "sama",
       "userId": "1605",
       "sinceId": "2135179055028662577",
-      "lastCheckedAt": "2026-12-22T10:44:16.465Z",
-      "lastSuccessAt": "2026-12-22T10:44:16.465Z",
+      "lastCheckedAt": "2026-12-22T17:43:45.867Z",
+      "lastSuccessAt": "2026-12-22T17:43:45.867Z",
       "lastRunStatus": "checked-0-posts",
       "postsScanned": 56,
       "latestObservedPost": {
@@ -49,9 +49,9 @@
       "username": "gdb",
       "userId": "162124540",
       "sinceId": "2135277548028547262",
-      "lastCheckedAt": "2026-12-22T10:44:18.999Z",
-      "lastSuccessAt": "2026-12-22T10:44:18.999Z",
-      "lastRunStatus": "checked-1-posts",
+      "lastCheckedAt": "2026-12-22T17:43:46.712Z",
+      "lastSuccessAt": "2026-12-22T17:43:46.712Z",
+      "lastRunStatus": "checked-0-posts",
       "postsScanned": 70,
       "latestObservedPost": {
         "id": "2135277548028547262",
@@ -66,8 +66,8 @@
       "username": "OpenAI",
       "userId": "4398626122",
       "sinceId": "2135114767421653372",
-      "lastCheckedAt": "2026-12-22T10:44:20.029Z",
-      "lastSuccessAt": "2026-12-22T10:44:20.029Z",
+      "lastCheckedAt": "2026-12-22T17:43:47.120Z",
+      "lastSuccessAt": "2026-12-22T17:43:47.120Z",
       "lastRunStatus": "checked-0-posts",
       "postsScanned": 50,
       "latestObservedPost": {
@@ -91,9 +91,9 @@
       "username": "OpenAIDevs",
       "userId": "1633874951508721686",
       "sinceId": "2135097340235219289",
-      "lastCheckedAt": "2026-12-22T03:36:39.112Z",
-      "lastSuccessAt": "2026-12-22T03:36:39.112Z",
-      "lastRunStatus": "collection-failed",
+      "lastCheckedAt": "2026-12-22T17:43:48.599Z",
+      "lastSuccessAt": "2026-12-22T17:43:48.599Z",
+      "lastRunStatus": "checked-0-posts",
       "postsScanned": 48,
       "latestObservedPost": {
         "id": "2135097340235219289",
@@ -107,22 +107,22 @@
     "dkundel": {
       "username": "dkundel",
       "userId": "53388766",
-      "sinceId": "2135272726667649513",
-      "lastCheckedAt": "2026-12-22T10:44:24.924Z",
-      "lastSuccessAt": "2026-12-22T10:44:24.924Z",
-      "lastRunStatus": "checked-1-posts",
-      "postsScanned": 60,
+      "sinceId": "2135423234308735164",
+      "lastCheckedAt": "2026-12-22T17:43:50.480Z",
+      "lastSuccessAt": "2026-12-22T17:43:50.480Z",
+      "lastRunStatus": "checked-2-posts",
+      "postsScanned": 62,
       "latestObservedPost": {
-        "id": "2135272726667649513",
-        "canonicalId": "2135272726667649513",
-        "text": "@sharifshameem Missed opportunity to take the photo on a bench for @trq212 bench",
-        "createdAt": "2026-12-22T07:14:24.000Z",
-        "url": "https://x.com/dkundel/status/2135272726667649513",
+        "id": "2135423234308735164",
+        "canonicalId": "2135423234308735164",
+        "text": "@techwithhannahm If you say so 🫡",
+        "createdAt": "2026-12-22T17:12:27.000Z",
+        "url": "https://x.com/dkundel/status/2135423234308735164",
         "media": []
       }
     }
   },
-  "lastRunStatus": "degraded-5-of-6-accounts",
+  "lastRunStatus": "checked-6-accounts",
   "matches": [
     {
       "version": "74273e428b0163f6210a0c0769b7c29b3dcdef3f519d43a60615ed5d8990c6df",
@@ -726,7 +726,9 @@
     "2135267190563590246": "e3c32ed56853b5ca376db4d7762e9b347b9d34d6f65079bded45798968b5e1aa",
     "2135269557887451298": "c83fd1a1bbaed88f33f35a4f15d7a3be535e30850d2fb061f9e3e539f2d0f2bc",
     "2135277548028547262": "d91c178a39c7f70f48ef5810be3d704c06b88d8956a1df32b96b96019b063f80",
-    "2135272726667649513": "0abf3b83cf63ee8a6ba35c61354d600a67744ca819bff78127d995e90db270f5"
+    "2135272726667649513": "0abf3b83cf63ee8a6ba35c61354d600a67744ca819bff78127d995e90db270f5",
+    "2135413034801570043": "ec7c5c4ca63c578550e8dcb162589152c32c5c7a5547c256ac4d9076fa2f4e39",
+    "2135423234308735164": "80071b204582c977ddc7296b3a031d39dc663f628c45df89406768c26ac98acf"
   },
   "eventParserVersion": 5
 }
