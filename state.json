@@ -14,35 +14,27 @@
     "thsottiaux": {
       "username": "thsottiaux",
       "userId": "1953337039510003712",
-      "sinceId": "2135188013458305415",
-      "lastCheckedAt": "2026-12-22T03:36:34.369Z",
-      "lastSuccessAt": "2026-12-22T03:36:34.369Z",
-      "lastRunStatus": "checked-3-posts",
-      "postsScanned": 149,
+      "sinceId": "2135269557887451298",
+      "lastCheckedAt": "2026-12-22T10:44:15.368Z",
+      "lastSuccessAt": "2026-12-22T10:44:15.368Z",
+      "lastRunStatus": "checked-11-posts",
+      "postsScanned": 160,
       "latestObservedPost": {
-        "id": "2135188013458305415",
-        "canonicalId": "2135188013458305415",
-        "text": "@DaxiaZ92304 @threejs @OpenAI @claudeai This guy is driving the second car https://t.co/jk3MPMkq0a",
-        "createdAt": "2026-12-22T01:37:46.000Z",
-        "url": "https://x.com/thsottiaux/status/2135188013458305415",
-        "media": [
-          {
-            "mediaKey": "2135187964691177472",
-            "type": "photo",
-            "url": "https://pbs.twimg.com/media/HaG2JCQbYAAlH9Q.jpg?name=orig",
-            "previewImageUrl": null,
-            "altText": null
-          }
-        ]
+        "id": "2135269557887451298",
+        "canonicalId": "2135269557887451298",
+        "text": "@niodev_ Just you, you're special",
+        "createdAt": "2026-12-22T07:01:48.000Z",
+        "url": "https://x.com/thsottiaux/status/2135269557887451298",
+        "media": []
       }
     },
     "sama": {
       "username": "sama",
       "userId": "1605",
       "sinceId": "2135179055028662577",
-      "lastCheckedAt": "2026-12-22T03:36:35.812Z",
-      "lastSuccessAt": "2026-12-22T03:36:35.812Z",
-      "lastRunStatus": "checked-1-posts",
+      "lastCheckedAt": "2026-12-22T10:44:16.465Z",
+      "lastSuccessAt": "2026-12-22T10:44:16.465Z",
+      "lastRunStatus": "checked-0-posts",
       "postsScanned": 56,
       "latestObservedPost": {
         "id": "2135179055028662577",
@@ -56,17 +48,17 @@
     "gdb": {
       "username": "gdb",
       "userId": "162124540",
-      "sinceId": "2135164718453260372",
-      "lastCheckedAt": "2026-12-22T03:36:36.853Z",
-      "lastSuccessAt": "2026-12-22T03:36:36.853Z",
+      "sinceId": "2135277548028547262",
+      "lastCheckedAt": "2026-12-22T10:44:18.999Z",
+      "lastSuccessAt": "2026-12-22T10:44:18.999Z",
       "lastRunStatus": "checked-1-posts",
-      "postsScanned": 69,
+      "postsScanned": 70,
       "latestObservedPost": {
-        "id": "2135164718453260372",
-        "canonicalId": "2135164718453260372",
-        "text": "ai empowers you",
-        "createdAt": "2026-12-22T00:05:12.000Z",
-        "url": "https://x.com/gdb/status/2135164718453260372",
+        "id": "2135277548028547262",
+        "canonicalId": "2135277548028547262",
+        "text": "the tokens must flow",
+        "createdAt": "2026-12-22T07:33:33.000Z",
+        "url": "https://x.com/gdb/status/2135277548028547262",
         "media": []
       }
     },
@@ -74,8 +66,8 @@
       "username": "OpenAI",
       "userId": "4398626122",
       "sinceId": "2135114767421653372",
-      "lastCheckedAt": "2026-12-22T03:36:37.586Z",
-      "lastSuccessAt": "2026-12-22T03:36:37.586Z",
+      "lastCheckedAt": "2026-12-22T10:44:20.029Z",
+      "lastSuccessAt": "2026-12-22T10:44:20.029Z",
       "lastRunStatus": "checked-0-posts",
       "postsScanned": 50,
       "latestObservedPost": {
@@ -101,7 +93,7 @@
       "sinceId": "2135097340235219289",
       "lastCheckedAt": "2026-12-22T03:36:39.112Z",
       "lastSuccessAt": "2026-12-22T03:36:39.112Z",
-      "lastRunStatus": "checked-0-posts",
+      "lastRunStatus": "collection-failed",
       "postsScanned": 48,
       "latestObservedPost": {
         "id": "2135097340235219289",
@@ -115,22 +107,22 @@
     "dkundel": {
       "username": "dkundel",
       "userId": "53388766",
-      "sinceId": "2135121631089758715",
-      "lastCheckedAt": "2026-12-22T03:36:39.973Z",
-      "lastSuccessAt": "2026-12-22T03:36:39.973Z",
-      "lastRunStatus": "checked-0-posts",
-      "postsScanned": 59,
+      "sinceId": "2135272726667649513",
+      "lastCheckedAt": "2026-12-22T10:44:24.924Z",
+      "lastSuccessAt": "2026-12-22T10:44:24.924Z",
+      "lastRunStatus": "checked-1-posts",
+      "postsScanned": 60,
       "latestObservedPost": {
-        "id": "2135121631089758715",
-        "canonicalId": "2135121631089758715",
-        "text": "@theo Congrats!",
-        "createdAt": "2026-12-21T21:14:00.000Z",
-        "url": "https://x.com/dkundel/status/2135121631089758715",
+        "id": "2135272726667649513",
+        "canonicalId": "2135272726667649513",
+        "text": "@sharifshameem Missed opportunity to take the photo on a bench for @trq212 bench",
+        "createdAt": "2026-12-22T07:14:24.000Z",
+        "url": "https://x.com/dkundel/status/2135272726667649513",
         "media": []
       }
     }
   },
-  "lastRunStatus": "checked-6-accounts",
+  "lastRunStatus": "degraded-5-of-6-accounts",
   "matches": [
     {
       "version": "74273e428b0163f6210a0c0769b7c29b3dcdef3f519d43a60615ed5d8990c6df",
@@ -721,7 +713,20 @@
     "2135186553198805012": "512ae1e9f1138e00ed6a3b6f15493a1d47b4ed2609a0eaf21cf096bced0b1aef",
     "2135188013458305415": "65526cf0c91a8dd346e30ed02955b8d4c1745a772e21d0c63fb02a9f796f3f58",
     "2135179055028662577": "d0af6505fb3da4d189d870d7d144de813acc93d8f44be4f8b69eda50229546e7",
-    "2135164718453260372": "28635c9ca4b85fae63634c30fcc578905018b3dfda75af107f453ed1dca8ee99"
+    "2135164718453260372": "28635c9ca4b85fae63634c30fcc578905018b3dfda75af107f453ed1dca8ee99",
+    "2135243369303728155": "1f37c0a366a339eb389d11521505c17c2763ad842a818320aab4c6a163b95b0d",
+    "2135243751832363451": "2c7364c6a728be46853e5caffad57c5e695a38e2000bb6e7346a0450055f9010",
+    "2135243967897931967": "239ce5e8008bec62d125947ba4df56b2f61630b2889a2ca76ff8590860ba6fec",
+    "2135244121535287785": "7c5ce0b1a3702d82706461e9f39072d1bdb4df4665b1dacc12ed63e8b2a67f08",
+    "2135244540336316427": "653d00b75234c8803b2d792c2f6e159506887730640452edb9855a6e8002459e",
+    "2135262027052355874": "fff76683722936fc3749fc60e43f6ca04fb50b18511f03456a2e84a25bc9ad12",
+    "2135264206672781354": "a87041d10ebf5bd840e4d729d368be23572d0eb93e3243e7bef4c44ef56999f3",
+    "2135265881873690766": "6b7c8a13916ba843d051bf19ace7ac35d943c720c399d9e24d9f7bba18ad83c0",
+    "2135266551179694191": "0b69ee5e8194c3fffc34e0199b7e51cb88e739fca9bccd17d559775fd952c826",
+    "2135267190563590246": "e3c32ed56853b5ca376db4d7762e9b347b9d34d6f65079bded45798968b5e1aa",
+    "2135269557887451298": "c83fd1a1bbaed88f33f35a4f15d7a3be535e30850d2fb061f9e3e539f2d0f2bc",
+    "2135277548028547262": "d91c178a39c7f70f48ef5810be3d704c06b88d8956a1df32b96b96019b063f80",
+    "2135272726667649513": "0abf3b83cf63ee8a6ba35c61354d600a67744ca819bff78127d995e90db270f5"
   },
   "eventParserVersion": 5
 }
