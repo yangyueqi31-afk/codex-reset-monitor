@@ -14,26 +14,34 @@
     "thsottiaux": {
       "username": "thsottiaux",
       "userId": "1953337039510003712",
-      "sinceId": "2135459661264621631",
-      "lastCheckedAt": "2026-12-23T02:45:31.777Z",
-      "lastSuccessAt": "2026-12-23T02:45:31.777Z",
-      "lastRunStatus": "checked-1-posts",
-      "postsScanned": 161,
+      "sinceId": "2135615064686363040",
+      "lastCheckedAt": "2026-12-23T09:11:03.250Z",
+      "lastSuccessAt": "2026-12-23T09:11:03.250Z",
+      "lastRunStatus": "checked-4-posts",
+      "postsScanned": 165,
       "latestObservedPost": {
-        "id": "2135459661264621631",
-        "canonicalId": "2135459661264621631",
-        "text": "@TimJayas You're special too",
-        "createdAt": "2026-12-22T19:37:12.000Z",
-        "url": "https://x.com/thsottiaux/status/2135459661264621631",
-        "media": []
+        "id": "2135615064686363040",
+        "canonicalId": "2135615064686363040",
+        "text": "@lucas_builds https://t.co/0EnggJ1HZH",
+        "createdAt": "2026-12-23T05:54:43.000Z",
+        "url": "https://x.com/thsottiaux/status/2135615064686363040",
+        "media": [
+          {
+            "mediaKey": "2135615019538903040",
+            "type": "photo",
+            "url": "https://pbs.twimg.com/media/HaM6i5ia8AAwxxN.png?name=orig",
+            "previewImageUrl": null,
+            "altText": null
+          }
+        ]
       }
     },
     "sama": {
       "username": "sama",
       "userId": "1605",
       "sinceId": "2135179055028662577",
-      "lastCheckedAt": "2026-12-23T02:45:32.481Z",
-      "lastSuccessAt": "2026-12-23T02:45:32.481Z",
+      "lastCheckedAt": "2026-12-23T09:11:04.344Z",
+      "lastSuccessAt": "2026-12-23T09:11:04.344Z",
       "lastRunStatus": "checked-0-posts",
       "postsScanned": 56,
       "latestObservedPost": {
@@ -48,17 +56,17 @@
     "gdb": {
       "username": "gdb",
       "userId": "162124540",
-      "sinceId": "2135517108444488034",
-      "lastCheckedAt": "2026-12-23T02:45:34.290Z",
-      "lastSuccessAt": "2026-12-23T02:45:34.290Z",
+      "sinceId": "2135636807824126178",
+      "lastCheckedAt": "2026-12-23T09:11:05.703Z",
+      "lastSuccessAt": "2026-12-23T09:11:05.703Z",
       "lastRunStatus": "checked-2-posts",
-      "postsScanned": 72,
+      "postsScanned": 74,
       "latestObservedPost": {
-        "id": "2135517108444488034",
-        "canonicalId": "2135517108444488034",
-        "text": "we've been investing in making GPT-6.3 Astra great for financial services applications, including financial reasoning, research, and judgment:",
-        "createdAt": "2026-12-22T23:25:29.000Z",
-        "url": "https://x.com/gdb/status/2135517108444488034",
+        "id": "2135636807824126178",
+        "canonicalId": "2135636807824126178",
+        "text": "how we've been building out our safety case process for every workload in our research environment:",
+        "createdAt": "2026-12-23T07:21:07.000Z",
+        "url": "https://x.com/gdb/status/2135636807824126178",
         "media": []
       }
     },
@@ -66,9 +74,9 @@
       "username": "OpenAI",
       "userId": "4398626122",
       "sinceId": "2135496525019255147",
-      "lastCheckedAt": "2026-12-23T02:45:36.057Z",
-      "lastSuccessAt": "2026-12-23T02:45:36.057Z",
-      "lastRunStatus": "checked-7-posts",
+      "lastCheckedAt": "2026-12-23T09:11:06.131Z",
+      "lastSuccessAt": "2026-12-23T09:11:06.131Z",
+      "lastRunStatus": "checked-0-posts",
       "postsScanned": 57,
       "latestObservedPost": {
         "id": "2135496525019255147",
@@ -91,9 +99,9 @@
       "username": "OpenAIDevs",
       "userId": "1633874951508721686",
       "sinceId": "2135458763918180446",
-      "lastCheckedAt": "2026-12-23T02:45:37.939Z",
-      "lastSuccessAt": "2026-12-23T02:45:37.939Z",
-      "lastRunStatus": "checked-2-posts",
+      "lastCheckedAt": "2026-12-23T09:11:06.884Z",
+      "lastSuccessAt": "2026-12-23T09:11:06.884Z",
+      "lastRunStatus": "checked-0-posts",
       "postsScanned": 50,
       "latestObservedPost": {
         "id": "2135458763918180446",
@@ -107,17 +115,17 @@
     "dkundel": {
       "username": "dkundel",
       "userId": "53388766",
-      "sinceId": "2135450179859800395",
-      "lastCheckedAt": "2026-12-23T02:45:39.660Z",
-      "lastSuccessAt": "2026-12-23T02:45:39.660Z",
-      "lastRunStatus": "checked-4-posts",
-      "postsScanned": 66,
+      "sinceId": "2135650220503666876",
+      "lastCheckedAt": "2026-12-23T09:11:08.044Z",
+      "lastSuccessAt": "2026-12-23T09:11:08.044Z",
+      "lastRunStatus": "checked-1-posts",
+      "postsScanned": 67,
       "latestObservedPost": {
-        "id": "2135450179859800395",
-        "canonicalId": "2135450179859800395",
-        "text": "@simpsoka Definitely some growth PM work here 🤣",
-        "createdAt": "2026-12-22T18:59:32.000Z",
-        "url": "https://x.com/dkundel/status/2135450179859800395",
+        "id": "2135650220503666876",
+        "canonicalId": "2135650220503666876",
+        "text": "I'm excited for all the new ways we will stretch existing technology! This is a cool example",
+        "createdAt": "2026-12-23T08:14:25.000Z",
+        "url": "https://x.com/dkundel/status/2135650220503666876",
         "media": []
       }
     }
@@ -744,7 +752,14 @@
     "2135432788740354262": "e1530dccefa679f1c59eff5d4faf6ca5dacd9d4fcd02cd35b961d313be51f214",
     "2135436235849994550": "ca020c359fc87eb1d914ff8e45c08e20852c5c3e1cff574f481d36df2111d85d",
     "2135439763167388082": "9da14267013cb5e41094a18ad1c54111e01aa00bfffdeb0f4e8f3a98a4a55cdb",
-    "2135450179859800395": "3fffa42743956edcd585ae5bc93c66787f500ed72c8f93b7bcdece7ca7748568"
+    "2135450179859800395": "3fffa42743956edcd585ae5bc93c66787f500ed72c8f93b7bcdece7ca7748568",
+    "2135597714704670741": "891138e17d6ca311a0f948309ba41e237b1b00ada81442d5142f8a1dab4ae203",
+    "2135597804961857644": "ef69fd3c804e836dcc5f2a7350d2fa187df8baa9481d00ea4463bdf12c5bbf7a",
+    "2135613618087690659": "dcac7efe7b91fa901114fbdaa93f0a28d896b6a1165435826465d929f0b663cb",
+    "2135615064686363040": "ce22140d54689442bc071c5b7cf93d14c150e354821edf8804349c427260391f",
+    "2135635288143909067": "4261dbfe1854c3c4436856299c7f3829e9606f4fe71fad287a1eabc26d067744",
+    "2135636807824126178": "d60653dc79307a170ba00dd51e982bb29173511a3c77a20540abb201415ac414",
+    "2135650220503666876": "22586bfaaad247d9d6ef62903efd49609b1ace9ade1dba8bc0660de932a611be"
   },
   "eventParserVersion": 5
 }
