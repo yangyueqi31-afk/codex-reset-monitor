@@ -17,7 +17,7 @@
       "sinceId": "2135615064686363040",
       "lastCheckedAt": "2026-12-23T16:35:13.827Z",
       "lastSuccessAt": "2026-12-23T16:35:13.827Z",
-      "lastRunStatus": "checked-0-posts",
+      "lastRunStatus": "collection-failed",
       "postsScanned": 165,
       "latestObservedPost": {
         "id": "2135615064686363040",
@@ -42,7 +42,7 @@
       "sinceId": "2135179055028662577",
       "lastCheckedAt": "2026-12-23T16:35:14.561Z",
       "lastSuccessAt": "2026-12-23T16:35:14.561Z",
-      "lastRunStatus": "checked-0-posts",
+      "lastRunStatus": "collection-failed",
       "postsScanned": 56,
       "latestObservedPost": {
         "id": "2135179055028662577",
@@ -59,7 +59,7 @@
       "sinceId": "2135636807824126178",
       "lastCheckedAt": "2026-12-23T16:35:15.560Z",
       "lastSuccessAt": "2026-12-23T16:35:15.560Z",
-      "lastRunStatus": "checked-0-posts",
+      "lastRunStatus": "collection-failed",
       "postsScanned": 74,
       "latestObservedPost": {
         "id": "2135636807824126178",
@@ -76,7 +76,7 @@
       "sinceId": "2135496525019255147",
       "lastCheckedAt": "2026-12-23T16:35:16.139Z",
       "lastSuccessAt": "2026-12-23T16:35:16.139Z",
-      "lastRunStatus": "checked-0-posts",
+      "lastRunStatus": "collection-failed",
       "postsScanned": 57,
       "latestObservedPost": {
         "id": "2135496525019255147",
@@ -101,7 +101,7 @@
       "sinceId": "2135458763918180446",
       "lastCheckedAt": "2026-12-23T16:35:18.167Z",
       "lastSuccessAt": "2026-12-23T16:35:18.167Z",
-      "lastRunStatus": "checked-0-posts",
+      "lastRunStatus": "collection-failed",
       "postsScanned": 50,
       "latestObservedPost": {
         "id": "2135458763918180446",
@@ -118,7 +118,7 @@
       "sinceId": "2135650220503666876",
       "lastCheckedAt": "2026-12-23T16:35:19.800Z",
       "lastSuccessAt": "2026-12-23T16:35:19.800Z",
-      "lastRunStatus": "checked-0-posts",
+      "lastRunStatus": "collection-failed",
       "postsScanned": 67,
       "latestObservedPost": {
         "id": "2135650220503666876",
@@ -130,7 +130,7 @@
       }
     }
   },
-  "lastRunStatus": "checked-6-accounts",
+  "lastRunStatus": "degraded-0-of-6-accounts",
   "matches": [
     {
       "version": "74273e428b0163f6210a0c0769b7c29b3dcdef3f519d43a60615ed5d8990c6df",
