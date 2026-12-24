@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-23T21:31:01.979Z",
+  "updatedAt": "2026-12-24T01:45:42.970Z",
   "username": "thsottiaux",
   "keyword": "reset",
   "monitor": {
     "provider": "fxembed",
-    "lastCheckedAt": "2026-12-23T16:35:19.800Z",
-    "lastSuccessAt": "2026-12-23T16:35:19.800Z",
-    "lastRunStatus": "degraded-0-of-6-accounts"
+    "lastCheckedAt": "2026-12-24T01:45:42.966Z",
+    "lastSuccessAt": "2026-12-24T01:45:42.966Z",
+    "lastRunStatus": "degraded-5-of-6-accounts"
   },
   "latestObservedPost": {
-    "id": "2135650220503666876",
-    "text": "I'm excited for all the new ways we will stretch existing technology! This is a cool example",
-    "url": "https://x.com/dkundel/status/2135650220503666876",
-    "postCreatedAt": "2026-12-23T08:14:25.000Z"
+    "id": "2135893554274898085",
+    "text": "Sound generation is available on desktop and web for all paid ChatGPT plans.\n\nLearn more about the model behind these capabilities and how we’re developing them responsibly:\n\nhttps://t.co/fKUx5YRoIB",
+    "url": "https://x.com/OpenAIDevs/status/2135893554274898085",
+    "postCreatedAt": "2026-12-24T00:21:20.000Z"
   },
   "latest": {
     "reset": {
