@@ -15,8 +15,8 @@
       "username": "thsottiaux",
       "userId": "1953337039510003712",
       "sinceId": "2135894450614550969",
-      "lastCheckedAt": "2026-12-24T15:17:33.148Z",
-      "lastSuccessAt": "2026-12-24T15:17:33.148Z",
+      "lastCheckedAt": "2026-12-24T20:42:06.813Z",
+      "lastSuccessAt": "2026-12-24T20:42:06.813Z",
       "lastRunStatus": "checked-0-posts",
       "postsScanned": 172,
       "latestObservedPost": {
@@ -68,7 +68,7 @@
       "sinceId": "2135793251282260248",
       "lastCheckedAt": "2026-12-24T15:17:37.436Z",
       "lastSuccessAt": "2026-12-24T15:17:37.436Z",
-      "lastRunStatus": "checked-0-posts",
+      "lastRunStatus": "collection-failed",
       "postsScanned": 60,
       "latestObservedPost": {
         "id": "2135793251282260248",
@@ -122,7 +122,7 @@
       }
     }
   },
-  "lastRunStatus": "degraded-2-of-6-accounts",
+  "lastRunStatus": "degraded-1-of-6-accounts",
   "matches": [
     {
       "version": "bd62f31748f8e2b35f1453538b3bc33d4364ed9d06251606d7f2c8754d0ec2f5",
