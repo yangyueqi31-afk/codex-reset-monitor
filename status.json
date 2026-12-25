@@ -1,39 +1,38 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-25T14:41:06.939Z",
+  "updatedAt": "2026-12-25T20:08:32.683Z",
   "username": "thsottiaux",
   "keyword": "reset",
   "monitor": {
     "provider": "fxembed",
-    "lastCheckedAt": "2026-12-25T14:41:06.935Z",
-    "lastSuccessAt": "2026-12-25T14:41:06.935Z",
+    "lastCheckedAt": "2026-12-25T20:08:32.674Z",
+    "lastSuccessAt": "2026-12-25T20:08:32.674Z",
     "lastRunStatus": "checked-6-accounts"
   },
   "latestObservedPost": {
-    "id": "2136366195767226543",
-    "text": "building at the speed of thought",
-    "url": "https://x.com/gdb/status/2136366195767226543",
-    "postCreatedAt": "2026-12-25T07:39:27.000Z"
+    "id": "2136554661037646150",
+    "text": "@ajambrosino @BubbleBrain or so you say",
+    "url": "https://x.com/thsottiaux/status/2136554661037646150",
+    "postCreatedAt": "2026-12-25T20:08:21.000Z"
   },
   "latest": {
     "reset": {
-      "version": "74273e428b0163f6210a0c0769b7c29b3dcdef3f519d43a60615ed5d8990c6df",
-      "id": "2134162240869916889",
-      "text": "OK fine. Reset landing tomorrow by 4pm PST. Merry GPT-6.3 Astra.",
-      "url": "https://x.com/thsottiaux/status/2134162240869916889",
-      "postCreatedAt": "2026-12-19T05:41:43.000Z",
-      "detectedAt": "2026-12-19T07:32:46.902Z",
+      "version": "c6c6739136e20dd17d5a42200c5b07261e11a2cb8f40a51a43cbd45aac474cfd",
+      "id": "2136547424890200433",
+      "text": "Reset lands before 1pm PST today. Hope you have a fabulous day.",
+      "url": "https://x.com/thsottiaux/status/2136547424890200433",
+      "postCreatedAt": "2026-12-25T19:39:35.000Z",
+      "detectedAt": "2026-12-25T20:08:26.999Z",
       "events": [
         {
           "type": "reset",
-          "status": "announced",
-          "evidence": "Reset landing tomorrow by 4pm PST",
+          "status": "scheduled",
+          "evidence": "Reset lands before 1pm PST today",
           "time": {
-            "kind": "unknown",
-            "start": null,
+            "kind": "exact",
+            "start": "2026-12-25T21:00:00.000Z",
             "end": null,
-            "evidence": "Reset landing tomorrow by 4pm PST",
-            "note": "同一事件包含多个时间，需要核对原文"
+            "evidence": "1pm PST today"
           }
         }
       ],
@@ -67,6 +66,29 @@
     "bankExpiry": null
   },
   "recent": [
+    {
+      "version": "c6c6739136e20dd17d5a42200c5b07261e11a2cb8f40a51a43cbd45aac474cfd",
+      "id": "2136547424890200433",
+      "text": "Reset lands before 1pm PST today. Hope you have a fabulous day.",
+      "url": "https://x.com/thsottiaux/status/2136547424890200433",
+      "postCreatedAt": "2026-12-25T19:39:35.000Z",
+      "detectedAt": "2026-12-25T20:08:26.999Z",
+      "events": [
+        {
+          "type": "reset",
+          "status": "scheduled",
+          "evidence": "Reset lands before 1pm PST today",
+          "time": {
+            "kind": "exact",
+            "start": "2026-12-25T21:00:00.000Z",
+            "end": null,
+            "evidence": "1pm PST today"
+          }
+        }
+      ],
+      "deliveryChannels": [],
+      "origin": "live"
+    },
     {
       "version": "bd62f31748f8e2b35f1453538b3bc33d4364ed9d06251606d7f2c8754d0ec2f5",
       "id": "2135894450614550969",

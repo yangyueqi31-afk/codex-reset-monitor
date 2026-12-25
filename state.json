@@ -14,17 +14,17 @@
     "thsottiaux": {
       "username": "thsottiaux",
       "userId": "1953337039510003712",
-      "sinceId": "2136217819234935272",
-      "lastCheckedAt": "2026-12-25T14:41:00.647Z",
-      "lastSuccessAt": "2026-12-25T14:41:00.647Z",
-      "lastRunStatus": "checked-0-posts",
-      "postsScanned": 173,
+      "sinceId": "2136554661037646150",
+      "lastCheckedAt": "2026-12-25T20:08:26.999Z",
+      "lastSuccessAt": "2026-12-25T20:08:26.999Z",
+      "lastRunStatus": "checked-4-posts",
+      "postsScanned": 177,
       "latestObservedPost": {
-        "id": "2136217819234935272",
-        "canonicalId": "2136217819234935272",
-        "text": "@Lumixlvow @niodev_ Yes",
-        "createdAt": "2026-12-24T21:49:51.000Z",
-        "url": "https://x.com/thsottiaux/status/2136217819234935272",
+        "id": "2136554661037646150",
+        "canonicalId": "2136554661037646150",
+        "text": "@ajambrosino @BubbleBrain or so you say",
+        "createdAt": "2026-12-25T20:08:21.000Z",
+        "url": "https://x.com/thsottiaux/status/2136554661037646150",
         "media": []
       }
     },
@@ -32,8 +32,8 @@
       "username": "sama",
       "userId": "1605",
       "sinceId": "2136163636779642958",
-      "lastCheckedAt": "2026-12-25T14:41:01.960Z",
-      "lastSuccessAt": "2026-12-25T14:41:01.960Z",
+      "lastCheckedAt": "2026-12-25T20:08:27.650Z",
+      "lastSuccessAt": "2026-12-25T20:08:27.650Z",
       "lastRunStatus": "checked-0-posts",
       "postsScanned": 59,
       "latestObservedPost": {
@@ -48,17 +48,17 @@
     "gdb": {
       "username": "gdb",
       "userId": "162124540",
-      "sinceId": "2136366195767226543",
-      "lastCheckedAt": "2026-12-25T14:41:03.227Z",
-      "lastSuccessAt": "2026-12-25T14:41:03.227Z",
-      "lastRunStatus": "checked-1-posts",
-      "postsScanned": 83,
+      "sinceId": "2136547262516117781",
+      "lastCheckedAt": "2026-12-25T20:08:29.231Z",
+      "lastSuccessAt": "2026-12-25T20:08:29.231Z",
+      "lastRunStatus": "checked-2-posts",
+      "postsScanned": 85,
       "latestObservedPost": {
-        "id": "2136366195767226543",
-        "canonicalId": "2136366195767226543",
-        "text": "building at the speed of thought",
-        "createdAt": "2026-12-25T07:39:27.000Z",
-        "url": "https://x.com/gdb/status/2136366195767226543",
+        "id": "2136547262516117781",
+        "canonicalId": "2136547262516117781",
+        "text": "12 days of Astra:",
+        "createdAt": "2026-12-25T19:38:57.000Z",
+        "url": "https://x.com/gdb/status/2136547262516117781",
         "media": []
       }
     },
@@ -66,8 +66,8 @@
       "username": "OpenAI",
       "userId": "4398626122",
       "sinceId": "2135793251282260248",
-      "lastCheckedAt": "2026-12-25T14:41:03.971Z",
-      "lastSuccessAt": "2026-12-25T14:41:03.971Z",
+      "lastCheckedAt": "2026-12-25T20:08:29.524Z",
+      "lastSuccessAt": "2026-12-25T20:08:29.524Z",
       "lastRunStatus": "checked-0-posts",
       "postsScanned": 60,
       "latestObservedPost": {
@@ -91,8 +91,8 @@
       "username": "OpenAIDevs",
       "userId": "1633874951508721686",
       "sinceId": "2135893554274898085",
-      "lastCheckedAt": "2026-12-25T14:41:05.537Z",
-      "lastSuccessAt": "2026-12-25T14:41:05.537Z",
+      "lastCheckedAt": "2026-12-25T20:08:31.215Z",
+      "lastSuccessAt": "2026-12-25T20:08:31.215Z",
       "lastRunStatus": "checked-0-posts",
       "postsScanned": 57,
       "latestObservedPost": {
@@ -108,8 +108,8 @@
       "username": "dkundel",
       "userId": "53388766",
       "sinceId": "2135650220503666876",
-      "lastCheckedAt": "2026-12-25T14:41:06.935Z",
-      "lastSuccessAt": "2026-12-25T14:41:06.935Z",
+      "lastCheckedAt": "2026-12-25T20:08:32.674Z",
+      "lastSuccessAt": "2026-12-25T20:08:32.674Z",
       "lastRunStatus": "checked-0-posts",
       "postsScanned": 67,
       "latestObservedPost": {
@@ -124,6 +124,33 @@
   },
   "lastRunStatus": "checked-6-accounts",
   "matches": [
+    {
+      "version": "c6c6739136e20dd17d5a42200c5b07261e11a2cb8f40a51a43cbd45aac474cfd",
+      "id": "2136547424890200433",
+      "canonicalId": "2136547424890200433",
+      "text": "Reset lands before 1pm PST today. Hope you have a fabulous day.",
+      "createdAt": "2026-12-25T19:39:35.000Z",
+      "url": "https://x.com/thsottiaux/status/2136547424890200433",
+      "media": [],
+      "detectedAt": "2026-12-25T20:08:26.999Z",
+      "events": [
+        {
+          "type": "reset",
+          "status": "scheduled",
+          "evidence": "Reset lands before 1pm PST today",
+          "time": {
+            "kind": "exact",
+            "start": "2026-12-25T21:00:00.000Z",
+            "end": null,
+            "evidence": "1pm PST today"
+          }
+        }
+      ],
+      "channels": [
+        "github-actions"
+      ],
+      "notifiedAt": "2026-12-25T20:08:32.678Z"
+    },
     {
       "version": "bd62f31748f8e2b35f1453538b3bc33d4364ed9d06251606d7f2c8754d0ec2f5",
       "id": "2135894450614550969",
@@ -808,7 +835,13 @@
     "2136165877812953337": "8df4fc1c5ae64b7d000b876f9db3a861feed724356c7b05b04f416f9bfc921de",
     "2136187959221305353": "39bee960aba5f62bbe136b97936ccf3cb0a11470cc6d93669e97d0db266d972a",
     "2136233260065882174": "58d708b730282d02260e7e48e569088d67f99fcc30f43dd4be5bee23b67d5650",
-    "2136366195767226543": "58f4532539a32d691d0356c777fcbf88eb2bab2ca3ed9dd395ffd79f9354799e"
+    "2136366195767226543": "58f4532539a32d691d0356c777fcbf88eb2bab2ca3ed9dd395ffd79f9354799e",
+    "2136546208084885541": "3a2af0e551133a814aa9a5e09c0a39dc3d34d0d175c6e2007928e991512622aa",
+    "2136546872844271733": "9e98de30849cac1d0404e12db9a052ef222c4be7bec7be7eeac10983e6424788",
+    "2136547424890200433": "c6c6739136e20dd17d5a42200c5b07261e11a2cb8f40a51a43cbd45aac474cfd",
+    "2136554661037646150": "079491ea15b2fe5aaf8f4ee0c9847fa282f1b4f6e11d79a8ba8bfeb677ee7bd4",
+    "2136546222362317286": "255ae7dd3ab32d819970bca84571a6e905178774eeb8bc9c8d32511c68bb88e4",
+    "2136547262516117781": "b346a4d565682710faa9913623256341934ac8b735eb4270a3be3919d6e2fe20"
   },
   "eventParserVersion": 5
 }
