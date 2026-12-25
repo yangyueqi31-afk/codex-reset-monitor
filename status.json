@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-24T20:42:14.267Z",
+  "updatedAt": "2026-12-25T00:47:12.188Z",
   "username": "thsottiaux",
   "keyword": "reset",
   "monitor": {
     "provider": "fxembed",
-    "lastCheckedAt": "2026-12-24T20:42:06.813Z",
-    "lastSuccessAt": "2026-12-24T20:42:06.813Z",
-    "lastRunStatus": "degraded-1-of-6-accounts"
+    "lastCheckedAt": "2026-12-25T00:47:12.184Z",
+    "lastSuccessAt": "2026-12-25T00:47:12.184Z",
+    "lastRunStatus": "checked-6-accounts"
   },
   "latestObservedPost": {
-    "id": "2136006809534206275",
-    "text": "in about 40 minutes, used Codex to make a tower defense game that takes ideas from many games from my childhood. really cool to see it generate the graphics, the sound, and the whole balanced gameplay experience. and was actually pretty fun to play.",
-    "url": "https://x.com/gdb/status/2136006809534206275",
-    "postCreatedAt": "2026-12-24T07:51:23.000Z"
+    "id": "2136233260065882174",
+    "text": "what used to take months can now take minutes",
+    "url": "https://x.com/gdb/status/2136233260065882174",
+    "postCreatedAt": "2026-12-24T22:51:13.000Z"
   },
   "latest": {
     "reset": {
