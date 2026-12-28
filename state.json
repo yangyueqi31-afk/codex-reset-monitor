@@ -14,17 +14,17 @@
     "thsottiaux": {
       "username": "thsottiaux",
       "userId": "1953337039510003712",
-      "sinceId": "2137032230476333092",
-      "lastCheckedAt": "2026-12-27T16:58:58.926Z",
-      "lastSuccessAt": "2026-12-27T16:58:58.926Z",
-      "lastRunStatus": "collection-failed",
-      "postsScanned": 194,
+      "sinceId": "2137338978378641753",
+      "lastCheckedAt": "2026-12-28T01:19:03.345Z",
+      "lastSuccessAt": "2026-12-28T01:19:03.345Z",
+      "lastRunStatus": "checked-1-posts",
+      "postsScanned": 195,
       "latestObservedPost": {
-        "id": "2137032230476333092",
-        "canonicalId": "2137032230476333092",
-        "text": "The holidays is putting our GPU fleet to the test. Didn't expect you all to have so much to do",
-        "createdAt": "2026-12-27T03:46:02.000Z",
-        "url": "https://x.com/thsottiaux/status/2137032230476333092",
+        "id": "2137338978378641753",
+        "canonicalId": "2137338978378641753",
+        "text": "At 4pm PST today, something was pressed. It takes 10-15 minutes for the world to notice.",
+        "createdAt": "2026-12-28T00:04:56.000Z",
+        "url": "https://x.com/thsottiaux/status/2137338978378641753",
         "media": []
       }
     },
@@ -32,9 +32,9 @@
       "username": "sama",
       "userId": "1605",
       "sinceId": "2136163636779642958",
-      "lastCheckedAt": "2026-12-27T16:59:00.320Z",
-      "lastSuccessAt": "2026-12-27T16:59:00.320Z",
-      "lastRunStatus": "collection-failed",
+      "lastCheckedAt": "2026-12-28T01:19:04.895Z",
+      "lastSuccessAt": "2026-12-28T01:19:04.895Z",
+      "lastRunStatus": "checked-0-posts",
       "postsScanned": 59,
       "latestObservedPost": {
         "id": "2136163636779642958",
@@ -49,9 +49,9 @@
       "username": "gdb",
       "userId": "162124540",
       "sinceId": "2137109245749575957",
-      "lastCheckedAt": "2026-12-27T16:59:01.625Z",
-      "lastSuccessAt": "2026-12-27T16:59:01.625Z",
-      "lastRunStatus": "collection-failed",
+      "lastCheckedAt": "2026-12-28T01:19:06.194Z",
+      "lastSuccessAt": "2026-12-28T01:19:06.194Z",
+      "lastRunStatus": "checked-0-posts",
       "postsScanned": 89,
       "latestObservedPost": {
         "id": "2137109245749575957",
@@ -66,9 +66,9 @@
       "username": "OpenAI",
       "userId": "4398626122",
       "sinceId": "2135793251282260248",
-      "lastCheckedAt": "2026-12-27T10:14:10.749Z",
-      "lastSuccessAt": "2026-12-27T10:14:10.749Z",
-      "lastRunStatus": "collection-failed",
+      "lastCheckedAt": "2026-12-28T01:19:07.187Z",
+      "lastSuccessAt": "2026-12-28T01:19:07.187Z",
+      "lastRunStatus": "checked-0-posts",
       "postsScanned": 60,
       "latestObservedPost": {
         "id": "2135793251282260248",
@@ -91,9 +91,9 @@
       "username": "OpenAIDevs",
       "userId": "1633874951508721686",
       "sinceId": "2135893554274898085",
-      "lastCheckedAt": "2026-12-27T16:59:05.458Z",
-      "lastSuccessAt": "2026-12-27T16:59:05.458Z",
-      "lastRunStatus": "collection-failed",
+      "lastCheckedAt": "2026-12-28T01:19:09.990Z",
+      "lastSuccessAt": "2026-12-28T01:19:09.990Z",
+      "lastRunStatus": "checked-0-posts",
       "postsScanned": 57,
       "latestObservedPost": {
         "id": "2135893554274898085",
@@ -108,9 +108,9 @@
       "username": "dkundel",
       "userId": "53388766",
       "sinceId": "2136847902551023954",
-      "lastCheckedAt": "2026-12-27T16:59:08.232Z",
-      "lastSuccessAt": "2026-12-27T16:59:08.232Z",
-      "lastRunStatus": "collection-failed",
+      "lastCheckedAt": "2026-12-28T01:19:12.954Z",
+      "lastSuccessAt": "2026-12-28T01:19:12.954Z",
+      "lastRunStatus": "checked-0-posts",
       "postsScanned": 72,
       "latestObservedPost": {
         "id": "2136847902551023954",
@@ -122,7 +122,7 @@
       }
     }
   },
-  "lastRunStatus": "degraded-0-of-6-accounts",
+  "lastRunStatus": "checked-6-accounts",
   "matches": [
     {
       "version": "e88ec6ef19742469fe5493e123fcbc5571087219fcff318a20cbf1de26453168",
@@ -919,7 +919,8 @@
     "2137015359102402842": "ed58a42509ee68be0e996c24df8f6fdbf6cfba1f1f4a6a3e6f3e2fda5559162d",
     "2137109245749575957": "0b5cc0e32aa9e1763072553068b4fe7f7c8a07a5aef1017a0b20716e21dfd4f6",
     "2137031908076986797": "5b290d492b409bd5630a068c0f77f493ee3834da6e3b920462fe8bab48d1ed13",
-    "2137032230476333092": "1ffe5133f44a04b220d37b0cb68a59cc193ba9b6add0dca4294511c523e65e9d"
+    "2137032230476333092": "1ffe5133f44a04b220d37b0cb68a59cc193ba9b6add0dca4294511c523e65e9d",
+    "2137338978378641753": "460995fbb6281df99a96e4dc90b1bc60d457313bcc875e0c7a41ad8633ce26bd"
   },
   "eventParserVersion": 5
 }

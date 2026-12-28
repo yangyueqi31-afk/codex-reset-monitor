@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-27T21:17:33.447Z",
+  "updatedAt": "2026-12-28T01:19:12.959Z",
   "username": "thsottiaux",
   "keyword": "reset",
   "monitor": {
     "provider": "fxembed",
-    "lastCheckedAt": "2026-12-27T16:59:08.232Z",
-    "lastSuccessAt": "2026-12-27T16:59:08.232Z",
-    "lastRunStatus": "degraded-0-of-6-accounts"
+    "lastCheckedAt": "2026-12-28T01:19:12.954Z",
+    "lastSuccessAt": "2026-12-28T01:19:12.954Z",
+    "lastRunStatus": "checked-6-accounts"
   },
   "latestObservedPost": {
-    "id": "2137109245749575957",
-    "text": "proof of the full Birch and Swinnerton-Dyer conjecture, including some related theory development:",
-    "url": "https://x.com/gdb/status/2137109245749575957",
-    "postCreatedAt": "2026-12-27T08:52:04.000Z"
+    "id": "2137338978378641753",
+    "text": "At 4pm PST today, something was pressed. It takes 10-15 minutes for the world to notice.",
+    "url": "https://x.com/thsottiaux/status/2137338978378641753",
+    "postCreatedAt": "2026-12-28T00:04:56.000Z"
   },
   "latest": {
     "reset": {
