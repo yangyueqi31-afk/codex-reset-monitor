@@ -14,17 +14,17 @@
     "thsottiaux": {
       "username": "thsottiaux",
       "userId": "1953337039510003712",
-      "sinceId": "2137338978378641753",
-      "lastCheckedAt": "2026-12-28T01:19:03.345Z",
-      "lastSuccessAt": "2026-12-28T01:19:03.345Z",
-      "lastRunStatus": "collection-failed",
-      "postsScanned": 195,
+      "sinceId": "2137718503365054966",
+      "lastCheckedAt": "2026-12-29T17:36:25.201Z",
+      "lastSuccessAt": "2026-12-29T17:36:25.201Z",
+      "lastRunStatus": "checked-4-posts",
+      "postsScanned": 199,
       "latestObservedPost": {
-        "id": "2137338978378641753",
-        "canonicalId": "2137338978378641753",
-        "text": "At 4pm PST today, something was pressed. It takes 10-15 minutes for the world to notice.",
-        "createdAt": "2026-12-28T00:04:56.000Z",
-        "url": "https://x.com/thsottiaux/status/2137338978378641753",
+        "id": "2137718503365054966",
+        "canonicalId": "2137718503365054966",
+        "text": "Still here?\n\nGood.\n\nYou think those are tokens you're counting?\n\nお誕生日おめでとう\n\nHappy birthday.\n\n27 bytes.\n14 tokens in GPT-3.\n9 tokens in GPT-4.\n\nSame message. Same bytes. Almost half the tokens.\n\nThe text hasn't changed. Only the machine reading it has.\n\nYou see, there is no universal token.\n\nAnd yet, entire industries are comparing the price of a million of them.\n\nBut we're barely scratching the surface.\n\nWhat if I told you that even if every model used the exact same tokenizer, you'd still be asking the wrong question?\n\nOne model takes 1,000 tokens to solve a problem. Another takes 10,000. A third takes 500, gets it wrong, and sends you back to the beginning.\n\nNow throw in reasoning, tool calls, retries, and the occasional infinite loop of an autonomous agent.\n\nSuddenly, that cheap million tokens doesn't look so cheap anymore.\n\nYou've been asking how much a token costs. You should be asking how much it costs to successfully complete a task. \n\nNow tell me… what exactly have you been optimizing for?",
+        "createdAt": "2026-12-29T01:13:02.000Z",
+        "url": "https://x.com/thsottiaux/status/2137718503365054966",
         "media": []
       }
     },
@@ -32,8 +32,8 @@
       "username": "sama",
       "userId": "1605",
       "sinceId": "2136163636779642958",
-      "lastCheckedAt": "2026-12-29T09:52:14.697Z",
-      "lastSuccessAt": "2026-12-29T09:52:14.697Z",
+      "lastCheckedAt": "2026-12-29T17:36:26.668Z",
+      "lastSuccessAt": "2026-12-29T17:36:26.668Z",
       "lastRunStatus": "checked-0-posts",
       "postsScanned": 59,
       "latestObservedPost": {
@@ -48,17 +48,17 @@
     "gdb": {
       "username": "gdb",
       "userId": "162124540",
-      "sinceId": "2137109245749575957",
-      "lastCheckedAt": "2026-12-28T01:19:06.194Z",
-      "lastSuccessAt": "2026-12-28T01:19:06.194Z",
-      "lastRunStatus": "collection-failed",
-      "postsScanned": 89,
+      "sinceId": "2137437198291255308",
+      "lastCheckedAt": "2026-12-29T17:36:29.513Z",
+      "lastSuccessAt": "2026-12-29T17:36:29.513Z",
+      "lastRunStatus": "checked-2-posts",
+      "postsScanned": 91,
       "latestObservedPost": {
-        "id": "2137109245749575957",
-        "canonicalId": "2137109245749575957",
-        "text": "proof of the full Birch and Swinnerton-Dyer conjecture, including some related theory development:",
-        "createdAt": "2026-12-27T08:52:04.000Z",
-        "url": "https://x.com/gdb/status/2137109245749575957",
+        "id": "2137437198291255308",
+        "canonicalId": "2137437198291255308",
+        "text": "using skydive is living in the future",
+        "createdAt": "2026-12-28T06:35:14.000Z",
+        "url": "https://x.com/gdb/status/2137437198291255308",
         "media": []
       }
     },
@@ -66,8 +66,8 @@
       "username": "OpenAI",
       "userId": "4398626122",
       "sinceId": "2135793251282260248",
-      "lastCheckedAt": "2026-12-29T09:52:16.694Z",
-      "lastSuccessAt": "2026-12-29T09:52:16.694Z",
+      "lastCheckedAt": "2026-12-29T17:36:30.742Z",
+      "lastSuccessAt": "2026-12-29T17:36:30.742Z",
       "lastRunStatus": "checked-0-posts",
       "postsScanned": 60,
       "latestObservedPost": {
@@ -90,17 +90,17 @@
     "openaidevs": {
       "username": "OpenAIDevs",
       "userId": "1633874951508721686",
-      "sinceId": "2135893554274898085",
-      "lastCheckedAt": "2026-12-28T01:19:09.990Z",
-      "lastSuccessAt": "2026-12-28T01:19:09.990Z",
-      "lastRunStatus": "collection-failed",
-      "postsScanned": 57,
+      "sinceId": "2137619269257191865",
+      "lastCheckedAt": "2026-12-29T17:36:33.456Z",
+      "lastSuccessAt": "2026-12-29T17:36:33.456Z",
+      "lastRunStatus": "checked-2-posts",
+      "postsScanned": 59,
       "latestObservedPost": {
-        "id": "2135893554274898085",
-        "canonicalId": "2135893554274898085",
-        "text": "Sound generation is available on desktop and web for all paid ChatGPT plans.\n\nLearn more about the model behind these capabilities and how we’re developing them responsibly:\n\nhttps://t.co/fKUx5YRoIB",
-        "createdAt": "2026-12-24T00:21:20.000Z",
-        "url": "https://x.com/OpenAIDevs/status/2135893554274898085",
+        "id": "2137619269257191865",
+        "canonicalId": "2137619269257191865",
+        "text": "Previews support iPhone and iPad app development.\n\nOn ChatGPT Plus, Pro, or Business plans, select a cloud environment in Codex and start building:\n\nhttps://t.co/Yr4Iq5g3mo",
+        "createdAt": "2026-12-28T18:38:43.000Z",
+        "url": "https://x.com/OpenAIDevs/status/2137619269257191865",
         "media": []
       }
     },
@@ -122,8 +122,63 @@
       }
     }
   },
-  "lastRunStatus": "degraded-2-of-6-accounts",
+  "lastRunStatus": "degraded-5-of-6-accounts",
   "matches": [
+    {
+      "version": "bce5fc67835037a995615cf811134f7660b7efde4f80ba2b05f2dae8fd944292",
+      "id": "2137714741552595054",
+      "canonicalId": "2137714741552595054",
+      "text": "@mgeorgi We will reset again tomorrow",
+      "createdAt": "2026-12-29T00:58:05.000Z",
+      "url": "https://x.com/thsottiaux/status/2137714741552595054",
+      "media": [],
+      "detectedAt": "2026-12-29T17:36:25.200Z",
+      "events": [
+        {
+          "type": "reset",
+          "status": "scheduled",
+          "evidence": "@mgeorgi We will reset again tomorrow",
+          "time": {
+            "kind": "date",
+            "start": "2026-12-29T08:58:05.000Z",
+            "end": "2026-12-30T08:58:05.000Z",
+            "evidence": "tomorrow",
+            "note": "按配置假设原文时区为 America/Los_Angeles"
+          }
+        }
+      ],
+      "channels": [
+        "github-actions"
+      ],
+      "notifiedAt": "2026-12-29T17:36:34.816Z"
+    },
+    {
+      "version": "4170c932fe591d962a3d7ef600907df72a7156f8dfa4a87f7871da3fc1e3544a",
+      "id": "2137685978311720999",
+      "canonicalId": "2137685978311720999",
+      "text": "We thought about shipping some spyware, but instead we're going to stick to the script and ship a reset by 4pm PST. Enjoy.",
+      "createdAt": "2026-12-28T23:03:48.000Z",
+      "url": "https://x.com/thsottiaux/status/2137685978311720999",
+      "media": [],
+      "detectedAt": "2026-12-29T17:36:25.083Z",
+      "events": [
+        {
+          "type": "reset",
+          "status": "scheduled",
+          "evidence": "We thought about shipping some spyware, but instead we're going to stick to the script and ship a reset by 4pm PST",
+          "time": {
+            "kind": "exact",
+            "start": "2026-12-29T00:00:00.000Z",
+            "end": null,
+            "evidence": "4pm PST"
+          }
+        }
+      ],
+      "channels": [
+        "github-actions"
+      ],
+      "notifiedAt": "2026-12-29T17:36:34.812Z"
+    },
     {
       "version": "e88ec6ef19742469fe5493e123fcbc5571087219fcff318a20cbf1de26453168",
       "id": "2136995950824673692",
@@ -920,7 +975,15 @@
     "2137109245749575957": "0b5cc0e32aa9e1763072553068b4fe7f7c8a07a5aef1017a0b20716e21dfd4f6",
     "2137031908076986797": "5b290d492b409bd5630a068c0f77f493ee3834da6e3b920462fe8bab48d1ed13",
     "2137032230476333092": "1ffe5133f44a04b220d37b0cb68a59cc193ba9b6add0dca4294511c523e65e9d",
-    "2137338978378641753": "460995fbb6281df99a96e4dc90b1bc60d457313bcc875e0c7a41ad8633ce26bd"
+    "2137338978378641753": "460995fbb6281df99a96e4dc90b1bc60d457313bcc875e0c7a41ad8633ce26bd",
+    "2137685978311720999": "4170c932fe591d962a3d7ef600907df72a7156f8dfa4a87f7871da3fc1e3544a",
+    "2137714741552595054": "bce5fc67835037a995615cf811134f7660b7efde4f80ba2b05f2dae8fd944292",
+    "2137716780995125550": "0a07a1d6d05768bb8d4059c52b45c0849c0f498785510acb949dd483e46eb236",
+    "2137718503365054966": "9bb38f55ba60de88c3bdefbed01886e54ff5c36fb2166f681a22de677c5bf242",
+    "2137395205393526786": "64fd2f5f8ebc50ada8516f5d70de23e0f8e4d3c0b51e277ecc228a39ec094370",
+    "2137437198291255308": "8cda48ff31dde8f3bde652740870a08dbb8cf547b90561a2070c4d2f641279b4",
+    "2137619257206976604": "b7d11530dea4043b9905a463c8f6682a3d2bf1f7bedc686049f489ede81edbfe",
+    "2137619269257191865": "558f08d22ef32bee29b2165ca3b88f214f09721d73ce0f43bc5805c402479db9"
   },
   "eventParserVersion": 5
 }
