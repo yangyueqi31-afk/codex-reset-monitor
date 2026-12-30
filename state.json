@@ -17,7 +17,7 @@
       "sinceId": "2138187410047631381",
       "lastCheckedAt": "2026-12-30T17:56:59.685Z",
       "lastSuccessAt": "2026-12-30T17:56:59.685Z",
-      "lastRunStatus": "checked-0-posts",
+      "lastRunStatus": "collection-failed",
       "postsScanned": 207,
       "latestObservedPost": {
         "id": "2138187410047631381",
@@ -34,7 +34,7 @@
       "sinceId": "2136163636779642958",
       "lastCheckedAt": "2026-12-30T17:57:00.348Z",
       "lastSuccessAt": "2026-12-30T17:57:00.348Z",
-      "lastRunStatus": "checked-0-posts",
+      "lastRunStatus": "collection-failed",
       "postsScanned": 59,
       "latestObservedPost": {
         "id": "2136163636779642958",
@@ -48,17 +48,17 @@
     "gdb": {
       "username": "gdb",
       "userId": "162124540",
-      "sinceId": "2138115213119631655",
-      "lastCheckedAt": "2026-12-30T17:57:01.681Z",
-      "lastSuccessAt": "2026-12-30T17:57:01.681Z",
+      "sinceId": "2138374030289772571",
+      "lastCheckedAt": "2026-12-30T23:15:25.622Z",
+      "lastSuccessAt": "2026-12-30T23:15:25.622Z",
       "lastRunStatus": "checked-1-posts",
-      "postsScanned": 93,
+      "postsScanned": 94,
       "latestObservedPost": {
-        "id": "2138115213119631655",
-        "canonicalId": "2138115213119631655",
-        "text": "try skydive",
-        "createdAt": "2026-12-30T03:29:25.000Z",
-        "url": "https://x.com/gdb/status/2138115213119631655",
+        "id": "2138374030289772571",
+        "canonicalId": "2138374030289772571",
+        "text": "skydive for small businesses:",
+        "createdAt": "2026-12-30T20:37:52.000Z",
+        "url": "https://x.com/gdb/status/2138374030289772571",
         "media": []
       }
     },
@@ -66,8 +66,8 @@
       "username": "OpenAI",
       "userId": "4398626122",
       "sinceId": "2135793251282260248",
-      "lastCheckedAt": "2026-12-30T17:57:02.148Z",
-      "lastSuccessAt": "2026-12-30T17:57:02.148Z",
+      "lastCheckedAt": "2026-12-30T23:15:26.807Z",
+      "lastSuccessAt": "2026-12-30T23:15:26.807Z",
       "lastRunStatus": "checked-0-posts",
       "postsScanned": 60,
       "latestObservedPost": {
@@ -91,8 +91,8 @@
       "username": "OpenAIDevs",
       "userId": "1633874951508721686",
       "sinceId": "2137989118311170332",
-      "lastCheckedAt": "2026-12-30T17:57:02.768Z",
-      "lastSuccessAt": "2026-12-30T17:57:02.768Z",
+      "lastCheckedAt": "2026-12-30T23:15:29.940Z",
+      "lastSuccessAt": "2026-12-30T23:15:29.940Z",
       "lastRunStatus": "checked-0-posts",
       "postsScanned": 61,
       "latestObservedPost": {
@@ -107,22 +107,22 @@
     "dkundel": {
       "username": "dkundel",
       "userId": "53388766",
-      "sinceId": "2137937861932695759",
-      "lastCheckedAt": "2026-12-30T17:57:04.005Z",
-      "lastSuccessAt": "2026-12-30T17:57:04.005Z",
-      "lastRunStatus": "checked-0-posts",
-      "postsScanned": 83,
+      "sinceId": "2138362583887577120",
+      "lastCheckedAt": "2026-12-30T23:15:33.096Z",
+      "lastSuccessAt": "2026-12-30T23:15:33.096Z",
+      "lastRunStatus": "checked-1-posts",
+      "postsScanned": 84,
       "latestObservedPost": {
-        "id": "2137937861932695759",
-        "canonicalId": "2137937861932695759",
-        "text": "@misakagogogo @thsottiaux @OpenAI @DJIGlobal @0xmts @chefbrent 👀",
-        "createdAt": "2026-12-29T15:44:41.000Z",
-        "url": "https://x.com/dkundel/status/2137937861932695759",
+        "id": "2138362583887577120",
+        "canonicalId": "2138362583887577120",
+        "text": "@altryne Can you shoot me a feedback ID with an example?",
+        "createdAt": "2026-12-30T19:52:23.000Z",
+        "url": "https://x.com/dkundel/status/2138362583887577120",
         "media": []
       }
     }
   },
-  "lastRunStatus": "checked-6-accounts",
+  "lastRunStatus": "degraded-4-of-6-accounts",
   "matches": [
     {
       "version": "bce5fc67835037a995615cf811134f7660b7efde4f80ba2b05f2dae8fd944292",
@@ -1004,7 +1004,9 @@
     "2138183421675569180": "a32e25d80d219ad5301b244a626132a7105fffcaf02a957c7767c7947c3ef5cb",
     "2138184585750180332": "92d37eada460e333e21ad97c3516d3d33c79d17fd516fa2d50f240cc966140bf",
     "2138187410047631381": "d9a0188fdacea8d9364b2a4f20c29302b2fdde073783c75a876112341a5235fc",
-    "2138115213119631655": "e0c37aa9196b8e33fb8ebb3824e6eb97aa24128baedfd5b22ff1578e0af8195f"
+    "2138115213119631655": "e0c37aa9196b8e33fb8ebb3824e6eb97aa24128baedfd5b22ff1578e0af8195f",
+    "2138374030289772571": "d56732e6b82e217539350877576e865e51db8c639bcf20cb8bb29b2f321d4924",
+    "2138362583887577120": "88bddf96303bb1a00a519aff17e3d3c76ef6dfa636b8152375ce11fba368532b"
   },
   "eventParserVersion": 5
 }
