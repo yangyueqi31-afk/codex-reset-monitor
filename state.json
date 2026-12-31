@@ -32,9 +32,9 @@
       "username": "sama",
       "userId": "1605",
       "sinceId": "2136163636779642958",
-      "lastCheckedAt": "2026-12-30T17:57:00.348Z",
-      "lastSuccessAt": "2026-12-30T17:57:00.348Z",
-      "lastRunStatus": "collection-failed",
+      "lastCheckedAt": "2026-12-31T03:43:59.537Z",
+      "lastSuccessAt": "2026-12-31T03:43:59.537Z",
+      "lastRunStatus": "checked-0-posts",
       "postsScanned": 59,
       "latestObservedPost": {
         "id": "2136163636779642958",
@@ -49,9 +49,9 @@
       "username": "gdb",
       "userId": "162124540",
       "sinceId": "2138374030289772571",
-      "lastCheckedAt": "2026-12-30T23:15:25.622Z",
-      "lastSuccessAt": "2026-12-30T23:15:25.622Z",
-      "lastRunStatus": "checked-1-posts",
+      "lastCheckedAt": "2026-12-31T03:44:00.698Z",
+      "lastSuccessAt": "2026-12-31T03:44:00.698Z",
+      "lastRunStatus": "checked-0-posts",
       "postsScanned": 94,
       "latestObservedPost": {
         "id": "2138374030289772571",
@@ -68,7 +68,7 @@
       "sinceId": "2135793251282260248",
       "lastCheckedAt": "2026-12-30T23:15:26.807Z",
       "lastSuccessAt": "2026-12-30T23:15:26.807Z",
-      "lastRunStatus": "checked-0-posts",
+      "lastRunStatus": "collection-failed",
       "postsScanned": 60,
       "latestObservedPost": {
         "id": "2135793251282260248",
@@ -93,7 +93,7 @@
       "sinceId": "2137989118311170332",
       "lastCheckedAt": "2026-12-30T23:15:29.940Z",
       "lastSuccessAt": "2026-12-30T23:15:29.940Z",
-      "lastRunStatus": "checked-0-posts",
+      "lastRunStatus": "collection-failed",
       "postsScanned": 61,
       "latestObservedPost": {
         "id": "2137989118311170332",
@@ -108,9 +108,9 @@
       "username": "dkundel",
       "userId": "53388766",
       "sinceId": "2138362583887577120",
-      "lastCheckedAt": "2026-12-30T23:15:33.096Z",
-      "lastSuccessAt": "2026-12-30T23:15:33.096Z",
-      "lastRunStatus": "checked-1-posts",
+      "lastCheckedAt": "2026-12-31T03:44:05.488Z",
+      "lastSuccessAt": "2026-12-31T03:44:05.488Z",
+      "lastRunStatus": "checked-0-posts",
       "postsScanned": 84,
       "latestObservedPost": {
         "id": "2138362583887577120",
@@ -122,7 +122,7 @@
       }
     }
   },
-  "lastRunStatus": "degraded-4-of-6-accounts",
+  "lastRunStatus": "degraded-3-of-6-accounts",
   "matches": [
     {
       "version": "bce5fc67835037a995615cf811134f7660b7efde4f80ba2b05f2dae8fd944292",
