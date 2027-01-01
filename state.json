@@ -17,7 +17,7 @@
       "sinceId": "2138881242385063951",
       "lastCheckedAt": "2027-01-01T06:39:42.839Z",
       "lastSuccessAt": "2027-01-01T06:39:42.839Z",
-      "lastRunStatus": "checked-25-posts",
+      "lastRunStatus": "collection-failed",
       "postsScanned": 232,
       "latestObservedPost": {
         "id": "2138881242385063951",
@@ -34,7 +34,7 @@
       "sinceId": "2136163636779642958",
       "lastCheckedAt": "2027-01-01T06:39:44.335Z",
       "lastSuccessAt": "2027-01-01T06:39:44.335Z",
-      "lastRunStatus": "checked-0-posts",
+      "lastRunStatus": "collection-failed",
       "postsScanned": 59,
       "latestObservedPost": {
         "id": "2136163636779642958",
@@ -51,7 +51,7 @@
       "sinceId": "2138839639616291045",
       "lastCheckedAt": "2027-01-01T06:39:46.023Z",
       "lastSuccessAt": "2027-01-01T06:39:46.023Z",
-      "lastRunStatus": "checked-2-posts",
+      "lastRunStatus": "collection-failed",
       "postsScanned": 96,
       "latestObservedPost": {
         "id": "2138839639616291045",
@@ -68,7 +68,7 @@
       "sinceId": "2135793251282260248",
       "lastCheckedAt": "2027-01-01T06:39:46.572Z",
       "lastSuccessAt": "2027-01-01T06:39:46.572Z",
-      "lastRunStatus": "checked-0-posts",
+      "lastRunStatus": "collection-failed",
       "postsScanned": 60,
       "latestObservedPost": {
         "id": "2135793251282260248",
@@ -110,7 +110,7 @@
       "sinceId": "2138788606248718689",
       "lastCheckedAt": "2027-01-01T06:39:49.598Z",
       "lastSuccessAt": "2027-01-01T06:39:49.598Z",
-      "lastRunStatus": "checked-4-posts",
+      "lastRunStatus": "collection-failed",
       "postsScanned": 88,
       "latestObservedPost": {
         "id": "2138788606248718689",
@@ -122,12 +122,11 @@
       }
     }
   },
-  "lastRunStatus": "degraded-5-of-6-accounts",
+  "lastRunStatus": "degraded-0-of-6-accounts",
   "matches": [
     {
       "version": "1539e4e17da61aeed25af07fb4205f0207c2573b901aa8ef6c0fd22248834533",
       "id": "2138805081932001443",
-      "canonicalId": "2138805081932001443",
       "text": "Happy new year to everyone in Europe and Asia. And soon to the rest of the world. Here is to an amazing 2027 ahead of us. Enjoy a full usage reset to start the year in style.",
       "createdAt": "2027-01-01T01:10:43.000Z",
       "url": "https://x.com/thsottiaux/status/2138805081932001443",
@@ -147,15 +146,14 @@
           }
         }
       ],
+      "notifiedAt": "2027-01-01T06:39:49.616Z",
       "channels": [
         "github-actions"
-      ],
-      "notifiedAt": "2027-01-01T06:39:49.616Z"
+      ]
     },
     {
       "version": "ca417bdafc3bb612ae6a1f32da681c8849f5e401947cb10db13d610316ff4e1d",
       "id": "2138509638547222619",
-      "canonicalId": "2138509638547222619",
       "text": "@Cowsep Tomorrow = Reset",
       "createdAt": "2026-12-31T05:36:44.000Z",
       "url": "https://x.com/thsottiaux/status/2138509638547222619",
@@ -175,15 +173,14 @@
           }
         }
       ],
+      "notifiedAt": "2027-01-01T06:39:49.612Z",
       "channels": [
         "github-actions"
-      ],
-      "notifiedAt": "2027-01-01T06:39:49.612Z"
+      ]
     },
     {
       "version": "5db4f6937a357c9db17c97277dddad26d61abdf59bdb56cc47ffadebf74b9090",
       "id": "2138488687654748540",
-      "canonicalId": "2138488687654748540",
       "text": "I want to say that we’re sorry.\n\nThe amount of stuff we shipped in December is something we should have been way more transparent about. Shipping GPT-6.3 Astra, native audio and video understanding, Persistent mode in Codex, Skydive, GPT-Live-1.2 and GPT-Ada all within a couple of weeks was excessive. Whatever our reasons were.\n\nWe gave you 3X the usage on Astra. I then noticed that number was going down as you used it and intervened on several occasions.\n\nYou shouldn’t have to turn on notifications on X to understand whether you’re going to bed tonight. I don’t think that’s right and you deserve a better developer experience.\n\nMany of you have asked how this happened. Humans here decide when to reset your rate limits. In this particular case, that human was me.\n\nHaving reviewed the logs, I can confirm the rate limit worked exactly as intended until I disabled it.\n\nI know some of you trust me less now when I say that was the last reset of the year. I get it and an apology won’t fix that alone. In the interest of full transparency, at the time of announcing the last reset of the year, I had already scheduled another one. See you tomorrow.",
       "createdAt": "2026-12-31T04:13:28.000Z",
       "url": "https://x.com/thsottiaux/status/2138488687654748540",
@@ -227,10 +224,10 @@
           }
         }
       ],
+      "notifiedAt": "2027-01-01T06:39:49.602Z",
       "channels": [
         "github-actions"
-      ],
-      "notifiedAt": "2027-01-01T06:39:49.602Z"
+      ]
     },
     {
       "version": "bce5fc67835037a995615cf811134f7660b7efde4f80ba2b05f2dae8fd944292",
