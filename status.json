@@ -1,38 +1,62 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-01T00:07:32.771Z",
+  "updatedAt": "2027-01-01T06:39:49.621Z",
   "username": "thsottiaux",
   "keyword": "reset",
   "monitor": {
     "provider": "fxembed",
-    "lastCheckedAt": "2026-12-31T03:44:05.488Z",
-    "lastSuccessAt": "2026-12-31T03:44:05.488Z",
-    "lastRunStatus": "degraded-0-of-6-accounts"
+    "lastCheckedAt": "2027-01-01T06:39:49.598Z",
+    "lastSuccessAt": "2027-01-01T06:39:49.598Z",
+    "lastRunStatus": "degraded-5-of-6-accounts"
   },
   "latestObservedPost": {
-    "id": "2138374030289772571",
-    "text": "skydive for small businesses:",
-    "url": "https://x.com/gdb/status/2138374030289772571",
-    "postCreatedAt": "2026-12-30T20:37:52.000Z"
+    "id": "2138881242385063951",
+    "text": "@KritiDiaries Hello, feedback please.",
+    "url": "https://x.com/thsottiaux/status/2138881242385063951",
+    "postCreatedAt": "2027-01-01T06:13:21.000Z"
   },
   "latest": {
     "reset": {
-      "version": "bce5fc67835037a995615cf811134f7660b7efde4f80ba2b05f2dae8fd944292",
-      "id": "2137714741552595054",
-      "text": "@mgeorgi We will reset again tomorrow",
-      "url": "https://x.com/thsottiaux/status/2137714741552595054",
-      "postCreatedAt": "2026-12-29T00:58:05.000Z",
-      "detectedAt": "2026-12-29T17:36:25.200Z",
+      "version": "5db4f6937a357c9db17c97277dddad26d61abdf59bdb56cc47ffadebf74b9090",
+      "id": "2138488687654748540",
+      "text": "I want to say that we’re sorry.\n\nThe amount of stuff we shipped in December is something we should have been way more transparent about. Shipping GPT-6.3 Astra, native audio and video understanding, Persistent mode in Codex, Skydive, GPT-Live-1.2 and GPT-Ada all within a couple of weeks was excessive. Whatever our reasons were.\n\nWe gave you 3X the usage on Astra. I then noticed that number was going down as you used it and intervened on several occasions.\n\nYou shouldn’t have to turn on notifications on X to understand whether you’re going to bed tonight. I don’t think that’s right and you deserve a better developer experience.\n\nMany of you have asked how this happened. Humans here decide when to reset your rate limits. In this particular case, that human was me.\n\nHaving reviewed the logs, I can confirm the rate limit worked exactly as intended until I disabled it.\n\nI know some of you trust me less now when I say that was the last reset of the year. I get it and an apology won’t fix that alone. In the interest of full transparency, at the time of announcing the last reset of the year, I had already scheduled another one. See you tomorrow.",
+      "url": "https://x.com/thsottiaux/status/2138488687654748540",
+      "postCreatedAt": "2026-12-31T04:13:28.000Z",
+      "detectedAt": "2027-01-01T06:39:42.838Z",
       "events": [
+        {
+          "type": "mention",
+          "status": "uncertain",
+          "evidence": "Humans here decide when to reset your rate limits",
+          "time": {
+            "kind": "unknown",
+            "start": null,
+            "end": null,
+            "evidence": "Humans here decide when to reset your rate limits",
+            "note": "未形成明确的重置承诺或完成确认"
+          }
+        },
+        {
+          "type": "mention",
+          "status": "uncertain",
+          "evidence": "I know some of you trust me less now when I say that was the last reset of the year",
+          "time": {
+            "kind": "unknown",
+            "start": null,
+            "end": null,
+            "evidence": "I know some of you trust me less now when I say that was the last reset of the year",
+            "note": "未形成明确的重置承诺或完成确认"
+          }
+        },
         {
           "type": "reset",
           "status": "scheduled",
-          "evidence": "@mgeorgi We will reset again tomorrow",
+          "evidence": "In the interest of full transparency, at the time of announcing the last reset of the year, I had already scheduled another one",
           "time": {
             "kind": "date",
-            "start": "2026-12-29T08:58:05.000Z",
-            "end": "2026-12-30T08:58:05.000Z",
-            "evidence": "tomorrow",
+            "start": "2027-12-30T08:13:28.000Z",
+            "end": "2027-12-31T08:13:28.000Z",
+            "evidence": "the year",
             "note": "按配置假设原文时区为 America/Los_Angeles"
           }
         }
@@ -67,6 +91,102 @@
     "bankExpiry": null
   },
   "recent": [
+    {
+      "version": "1539e4e17da61aeed25af07fb4205f0207c2573b901aa8ef6c0fd22248834533",
+      "id": "2138805081932001443",
+      "text": "Happy new year to everyone in Europe and Asia. And soon to the rest of the world. Here is to an amazing 2027 ahead of us. Enjoy a full usage reset to start the year in style.",
+      "url": "https://x.com/thsottiaux/status/2138805081932001443",
+      "postCreatedAt": "2027-01-01T01:10:43.000Z",
+      "detectedAt": "2027-01-01T06:39:42.839Z",
+      "events": [
+        {
+          "type": "mention",
+          "status": "uncertain",
+          "evidence": "Enjoy a full usage reset to start the year in style",
+          "time": {
+            "kind": "unknown",
+            "start": null,
+            "end": null,
+            "evidence": "Enjoy a full usage reset to start the year in style",
+            "note": "未形成明确的重置承诺或完成确认"
+          }
+        }
+      ],
+      "deliveryChannels": [],
+      "origin": "live"
+    },
+    {
+      "version": "ca417bdafc3bb612ae6a1f32da681c8849f5e401947cb10db13d610316ff4e1d",
+      "id": "2138509638547222619",
+      "text": "@Cowsep Tomorrow = Reset",
+      "url": "https://x.com/thsottiaux/status/2138509638547222619",
+      "postCreatedAt": "2026-12-31T05:36:44.000Z",
+      "detectedAt": "2027-01-01T06:39:42.839Z",
+      "events": [
+        {
+          "type": "mention",
+          "status": "uncertain",
+          "evidence": "@Cowsep Tomorrow = Reset",
+          "time": {
+            "kind": "unknown",
+            "start": null,
+            "end": null,
+            "evidence": "@Cowsep Tomorrow = Reset",
+            "note": "未形成明确的重置承诺或完成确认"
+          }
+        }
+      ],
+      "deliveryChannels": [],
+      "origin": "live"
+    },
+    {
+      "version": "5db4f6937a357c9db17c97277dddad26d61abdf59bdb56cc47ffadebf74b9090",
+      "id": "2138488687654748540",
+      "text": "I want to say that we’re sorry.\n\nThe amount of stuff we shipped in December is something we should have been way more transparent about. Shipping GPT-6.3 Astra, native audio and video understanding, Persistent mode in Codex, Skydive, GPT-Live-1.2 and GPT-Ada all within a couple of weeks was excessive. Whatever our reasons were.\n\nWe gave you 3X the usage on Astra. I then noticed that number was going down as you used it and intervened on several occasions.\n\nYou shouldn’t have to turn on notifications on X to understand whether you’re going to bed tonight. I don’t think that’s right and you deserve a better developer experience.\n\nMany of you have asked how this happened. Humans here decide when to reset your rate limits. In this particular case, that human was me.\n\nHaving reviewed the logs, I can confirm the rate limit worked exactly as intended until I disabled it.\n\nI know some of you trust me less now when I say that was the last reset of the year. I get it and an apology won’t fix that alone. In the interest of full transparency, at the time of announcing the last reset of the year, I had already scheduled another one. See you tomorrow.",
+      "url": "https://x.com/thsottiaux/status/2138488687654748540",
+      "postCreatedAt": "2026-12-31T04:13:28.000Z",
+      "detectedAt": "2027-01-01T06:39:42.838Z",
+      "events": [
+        {
+          "type": "mention",
+          "status": "uncertain",
+          "evidence": "Humans here decide when to reset your rate limits",
+          "time": {
+            "kind": "unknown",
+            "start": null,
+            "end": null,
+            "evidence": "Humans here decide when to reset your rate limits",
+            "note": "未形成明确的重置承诺或完成确认"
+          }
+        },
+        {
+          "type": "mention",
+          "status": "uncertain",
+          "evidence": "I know some of you trust me less now when I say that was the last reset of the year",
+          "time": {
+            "kind": "unknown",
+            "start": null,
+            "end": null,
+            "evidence": "I know some of you trust me less now when I say that was the last reset of the year",
+            "note": "未形成明确的重置承诺或完成确认"
+          }
+        },
+        {
+          "type": "reset",
+          "status": "scheduled",
+          "evidence": "In the interest of full transparency, at the time of announcing the last reset of the year, I had already scheduled another one",
+          "time": {
+            "kind": "date",
+            "start": "2027-12-30T08:13:28.000Z",
+            "end": "2027-12-31T08:13:28.000Z",
+            "evidence": "the year",
+            "note": "按配置假设原文时区为 America/Los_Angeles"
+          }
+        }
+      ],
+      "deliveryChannels": [],
+      "origin": "live"
+    },
     {
       "version": "bce5fc67835037a995615cf811134f7660b7efde4f80ba2b05f2dae8fd944292",
       "id": "2137714741552595054",
